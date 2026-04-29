@@ -4,7 +4,7 @@
 
 Math help section:
 
-Common notation:
+### Common notation:
 
 * $Rn$ - space dimension
 * $Bn$ - number of elements
@@ -12,7 +12,7 @@ Common notation:
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 
-Elements sizing:
+### Elements sizing:
 
 * $G_c$ or $\alpha=const$ - relative changes speed, units: $[1/second]$
 * $R_c=const$ - initial radius at current changes speed, units: $[meters]$
@@ -28,7 +28,7 @@ _conduction_:
 
 $$R(t+dt)=R_c (1+\alpha\cdot  t)+R_c\cdot \alpha\cdot  dt=R_c (1+\alpha\cdot  t)\left(1+\tfrac{\alpha}{(1+\alpha\cdot t)}dt\right)=R(t)(1+G_t\cdot dt)$$
 
-Time change prediction: 
+### Time change prediction: 
 
 Algebraic solution for inner and outer interaction is descriribed in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidense with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
 
@@ -38,7 +38,7 @@ $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\righ
 
 $dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A})=\frac{b}{a}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
-Functions: $void\quad TimeCalcBE(void),\quad Real\quad EloutT[i,j]$
+**Functions**: $void\quad TimeCalcBE(void),\quad Real\quad EloutT[i,j]$
 
 _kinematic equation for sizing element_:
 
@@ -52,6 +52,7 @@ $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
 $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=Rb-R_t$
 
+### Initial speed values:
 
 Energy $kT$, with even initial PDF, $v\in[0:V]$:
 
