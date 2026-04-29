@@ -92,4 +92,6 @@ Energy $kT$, with even initial PDF, $v\in[0:V]$:
 
 $\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_i^2}{2}=Rn\ Bn \tfrac{k T}{2}, \quad \tfrac{1}{V}\int_{0}^{V} v^2 d v=\tfrac{1}{3}V^2$
 
-$\tfrac{1}{3} Rn\ Bn\ m\ V^2=Bn\ Rn\ kT,\quad V=\sqrt{\tfrac{3\ kT}{m}}$                   
+$\tfrac{1}{3} Rn\ Bn\ m\ V^2=Bn\ Rn\ kT,\quad V=\sqrt{\tfrac{3\ kT}{m}}$    
+
+Maxwell–Boltzmann PDF: $p(v,\alpha,Rn)=2 \alpha^{Rn/2}v^{Rn-1}\exp(-\alpha v^2)/\Gamma(Rn/2),\quad \alpha=m/(2kT)$ do not provide initially agreed directions. For the case of statistical tasks it will also require some time to mixture, therefore simple even PDF $p(v,\alpha,n)=1/V$ was used.  
