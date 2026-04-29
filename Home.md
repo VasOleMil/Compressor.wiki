@@ -94,7 +94,7 @@ $\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_i^2}{2}=Rn\ Bn \tfrac{k T}{2}, \quad
 
 $\tfrac{1}{3} Rn\ Bn\ m\ V^2=Bn\ Rn\ kT,\quad V=\sqrt{\tfrac{3\ kT}{m}}$    
 
-Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gamma(n/2),\quad \beta=m/(2kT)$ do not provide initially agreed directions, $n$ - notates space dimension. For the case of statistical tasks it will also require some time to mixture, therefore simple even PDF $p(v,\beta,Rn)=1/V$ was used. Table for quick reference on values and its approximation for test if mixturing is enough. 
+Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gamma(n/2),\quad \beta=m/(2kT)$ do not provide initially agreed directions, $n$ - notates space dimension. For the case of statistical tasks it will also require some time to mixture, therefore simple even PDF $p(v,\beta,n)=1/V$ was used. Table for quick reference on values and its approximation for test if mixturing is enough. 
 | Name| Approximation | Value |
 | --- | --- | --- |
 | $v_{rms}=\sqrt{<v^2>}$ | $\sqrt{\sum_{i=1}^N v_i^2/N}$ | $\sqrt{n/(2\beta)}$ | 
