@@ -16,10 +16,10 @@ Elements sizing:
 
 * $G_c$ or $\alpha=const$ - relative changes speed, units: $[1/second]$
 * $R_c=const$ - initial radius at current changes speed, units: $[meters]$
-* $R_t=R(t)=R_c (1+\alpha\cdot  t)$ - current element radius
+* $R_t=R(t)=R_c (1+\alpha\cdot  t)$ - current element radius, units: $[meters]$
 * $G_g=G(\alpha ,t)=\alpha/(1+\alpha\cdot t)$ - differential change speed, units: $[1/second]$
-* $R(t+dt)=R(t)(1+G_g\cdot dt)$ - sizing differential form
-* $V=R_t\cdot G_g=R_c\cdot G_c=const$ - element surface speed, units: $[meters/second]$. 
+* $V_c=R_t\cdot G_g=R_c\cdot G_c=const$ - element surface speed, units: $[meters/second]$.
+* $R(t+dt)=R(t)(1+G_g\cdot dt)$ - sizing differential form 
 
 _sizing differential form conduction_:
 
