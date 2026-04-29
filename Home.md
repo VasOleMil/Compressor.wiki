@@ -15,9 +15,9 @@ Common notation:
 Elements sizing:
 
 * $G_c$ or $\alpha=const$ - relative changes speed, units: $[1/second]$
-* $G_g=G(\alpha ,t)=\alpha/(1+\alpha\cdot t)$ - differential change speed, units: $[1/second]$
 * $R_c=const$ - initial radius at current changes speed, units: $[meters]$
 * $R_t=R(t)=R_c (1+\alpha\cdot  t)$ - current element radius
+* $G_g=G(\alpha ,t)=\alpha/(1+\alpha\cdot t)$ - differential change speed, units: $[1/second]$
 * $R(t+dt)=R(t)(1+G_g\cdot dt)$ - sizing differential form
 * $V=R_t\cdot G_g=R_c\cdot G_c=const$ - element surface speed, units: $[meters/second]$. 
 
