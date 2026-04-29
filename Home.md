@@ -20,7 +20,9 @@ Elements sizing:
 * $G_t=G(\alpha ,t)=\alpha/(1+\alpha\cdot t)$ - differential change speed, units: $[1/second]$
 * $V_c=R_t\cdot G_t=R_c\cdot G_c=const$ - element surface speed, units: $[meters/second]$.
 
-$R(t+dt)=R(t)(1+G_t\cdot dt)$ - sizing differential form 
+_sizing differential form_:
+
+$$R(t+dt)=R(t)(1+G_t\cdot dt)$$  
 
 _conduction_:
 
