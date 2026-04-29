@@ -28,19 +28,29 @@ $R(t+dt)=R_c (1+\alpha\cdot  t)+R_c\cdot \alpha\cdot  dt=R_c (1+\alpha\cdot  t)\
 
 Time change prediction: 
 
+Algebraic solution for inner and outer interaction is descriribed in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidense with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
+
+Solution can be expressed in explicit two parametric normalized form in relative units, for calculus and anaclitic consideration.
+
+$a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, 
+
+$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A})=\frac{b}{a}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
+
+ 
+
 Function $void\quad TimeCalcBE(void)$ or $EloutT[i,j]$
 
-Lets write kinematic equation for non sizing element $\alpha=0$:
+Kinematic equation for sizing element:
 
-$|\vec{r} + \vec{v}dt| = (Rb-Rc)$ 
+$$(\vec{r}+\vec{v}dt)^2=(Rb-R_t(1+G_t\ dt))^2$$
 
-resulting vector direction in left part is unknown, so in order to obtain scalars, square equality:
+$$rr+2rv*dt+vv*dt^2=(Rb-R_t)^2-2(R_t\ G_t)\ (Rb-R_t)dt+(Rt*G_t)^2 dt^2$$
 
-$rr+2 rv*dt+vv*dt^2=(R_b-R_c)^2$
+$A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, explicit two parametric normalized form in relative units for calculus and anaclitic consideration.
 
-$vv*dt^2+2rv*dt+(rr-RS)=0,\quad RS=(R_b-R_c)^2$
+$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
-$dt=\frac{-rv+\sqrt{rv^2-(rr-RS)vv}}{vv},\quad rr<RS$
+
 
 Energy $kT$, with even initial PDF, $v\in[0:V]$:
 
