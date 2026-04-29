@@ -28,6 +28,24 @@ _conduction_:
 
 $$R(t+dt)=R_c (1+\alpha\cdot  t)+R_c\cdot \alpha\cdot  dt=R_c (1+\alpha\cdot  t)\left(1+\tfrac{\alpha}{(1+\alpha\cdot t)}dt\right)=R(t)(1+G_t\cdot dt)$$
 
+### Vector notation:
+
+* scalar products:
+
+$$rr=(\vec{r} \cdot \vec{r}), \quad rv=(\vec{r} \cdot \vec{v}),\quad vv=(\vec{v} \cdot \vec{v})$$
+
+* radial and normal vector: 
+
+$$\vec{r}=\vec{r}_{ij}=\vec{r}_j-\vec{r}_i, \quad (\vec{n} \cdot \vec{r})=0, \quad (\vec{n} \cdot \vec{n}) = 1 $$
+
+* speed vector, radial and normal portion:
+
+$$\vec{v}_i=\vec{v}_{ir}+\vec{v}_{in},\quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{r}\tfrac{\vec{r}}{r}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad \vec{v}_{in}= (\vec{v}_i \cdot \vec{n})\cdot \vec{n}=\vec{v}_i-\vec{v}_{ir}$$
+
+* element`s surface sizing speed, collinear to radial vector:
+
+$$\vec{V_c}=R_c\cdot G_c\tfrac{\vec{r}}{r}=\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
+
 ### Time change prediction: 
 
 Algebraic solution for inner and outer interaction is descriribed in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidense with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
