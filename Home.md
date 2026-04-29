@@ -44,7 +44,7 @@ $$(\vec{r}+\vec{v}dt)^2=(Rb-R_t(1+G_t\ dt))^2$$
 
 $$rr+2 rv\ dt+vv\  dt^2=(Rb-R_t)^2-2(R_t\ G_t)\ (Rb-R_t)dt+(R_t\ G_t)^2 dt^2$$
 
-$$dt =\frac{b}{a}(-1+\sqrt{1-A})$$
+$$dt =\frac{-b+\sqrt{b^2-a\ c}}{a}$$
 
 $$( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$$
 
