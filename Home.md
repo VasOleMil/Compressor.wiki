@@ -30,26 +30,25 @@ Time change prediction:
 
 Algebraic solution for inner and outer interaction is descriribed in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidense with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
 
-Solution can be expressed in explicit two parametric normalized form in relative units, for calculus and anaclitic consideration.
+Solution can be expressed in explicit two parametric normalized form in relative units:
 
 $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, 
 
 $dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A})=\frac{b}{a}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
- 
-
-Function $void\quad TimeCalcBE(void)$ or $EloutT[i,j]$
+Functions: $void\quad TimeCalcBE(void),\quad Real\quad EloutT[i,j]$
 
 Kinematic equation for sizing element:
 
 $$(\vec{r}+\vec{v}dt)^2=(Rb-R_t(1+G_t\ dt))^2$$
 
-$$rr+2rv*dt+vv*dt^2=(Rb-R_t)^2-2(R_t\ G_t)\ (Rb-R_t)dt+(Rt*G_t)^2 dt^2$$
+$$rr+2 rv\ dt+vv\  dt^2=(Rb-R_t)^2-2(R_t\ G_t)\ (Rb-R_t)dt+(R_t\ G_t)^2 dt^2$$
 
-$A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, explicit two parametric normalized form in relative units for calculus and anaclitic consideration.
+$$dt =\frac{b}{a}(-1+\sqrt{1-A})$$
 
-$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
+$$( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$$
 
+$$VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=Rb-R_t$$
 
 
 Energy $kT$, with even initial PDF, $v\in[0:V]$:
