@@ -38,19 +38,35 @@ $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\righ
 
 $dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A})=\frac{b}{a}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
-**Functions**: $void\quad TimeCalcBE(void),\quad Real\quad EloutT[i,j]$
+**Functions**: $void\quad TimeCalcBE(void),\quad Real\quad EloutT[i]$
 
 _kinematic equation for sizing element_:
 
-$$(\vec{r}+\vec{v}dt)^2=(Rb-R_t(1+G_t\ dt))^2$$
+$$(\vec{r}+\vec{v}dt)^2=(R_b-R_t(1+G_t\ dt))^2$$
 
-$$rr+2 rv\ dt+vv\  dt^2=(Rb-R_t)^2-2(R_t\ G_t)\ (Rb-R_t)dt+(R_t\ G_t)^2 dt^2$$
+$$rr+2 rv\ dt+vv\  dt^2=(R_b-R_t)^2-2(R_t\ G_t)\ (R_b-R_t)dt+(R_t\ G_t)^2 dt^2$$
 
 $dt =\frac{-b+\sqrt{b^2-a\ c}}{a}$
 
 $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
-$VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=Rb-R_t$
+$VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
+
+**Functions**: $void\quad TimeCalcEE(void),\quad Real\quad ElintT[i,j]$
+
+_kinematic equation for sizing element_:
+
+$$(\vec{r}_{ij}+\vec{v}_{ij}dt)^2=((R_{tj}+R_{ti})((1+G_t\ dt))^2$$
+
+$$rr+2 rv\ dt+vv\  dt^2=(R_j+R_i)^2+2G_t\ (R_j+R_i)^2\ dt+(G_t (R_j+R_i))^2\ dt^2$$
+
+$dt =\frac{-b-\sqrt{b^2-a\ c}}{a}$
+
+$( a = (vv - VV) ),\quad( b = (rv - RV) ),\quad( c =( rr - RR) )\ge 0$
+
+$VV=aa\ RS,\quad RV=ae\ RS,\quad RR=ee\ RS$
+
+$aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci})^2$
 
 ### Initial speed values:
 
