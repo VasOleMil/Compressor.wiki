@@ -26,6 +26,22 @@ _conduction_:
 
 $R(t+dt)=R_c (1+\alpha\cdot  t)+R_c\cdot \alpha\cdot  dt=R_c (1+\alpha\cdot  t)\left(1+\tfrac{\alpha}{(1+\alpha\cdot t)}dt\right)=R(t)(1+G_t\cdot dt)$
 
+Time change prediction: 
+
+Function $void\quad TimeCalcBE(void)$ or $EloutT[i,j]$
+
+Lets write kinematic equation for non sizing element $\alpha=0$:
+
+$|\vec{r} + \vec{v}dt| = (Rb-Rc)$ 
+
+resulting vector direction in left part is unknown, so in order to obtain scalars, square equality:
+
+$rr+2 rv*dt+vv*dt^2=(R_b-R_c)^2$
+
+$vv*dt^2+2rv*dt+(rr-RS)=0,\quad RS=(R_b-R_c)^2$
+
+$dt=\frac{-rv+\sqrt{rv^2-(rr-RS)vv}}{vv},\quad rr<RS$
+
 Energy $kT$, with even initial PDF, $v\in[0:V]$:
 
 $\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_i^2}{2}=Rn\ Bn \tfrac{k T}{2}, \quad \tfrac{1}{V}\int_{0}^{V} v^2 d v=\tfrac{1}{3}V^2$
