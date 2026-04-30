@@ -106,7 +106,7 @@ Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gam
 
 **Bound size**: for testing, obtained from simplified expression of equal gemetrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
 
-$$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn(Bn-1)}{2}}, \quad R_b =  r \left(1+2\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)^{-1/Rn}\right), \quad V_r=\pi^{Rn/2}/\Gamma(Rn/2+1) r^{Rn}$$
+$$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn(Bn-1)}{2}}, \quad R_b =  r \left(1+2\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)^{-1/Rn}\right), \quad V(r,Rn)=\tfrac{\pi^{Rn/2}}{\Gamma(Rn/2+1)} r^{Rn}$$
 
 _conduction_:
 
