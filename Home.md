@@ -102,7 +102,7 @@ Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gam
 | $v_{mean}=\mu$ | $\sum_{i=1}^N  \|v_i\| / N $ | $\Gamma((n+1)/2)/(\Gamma(n/2)\sqrt{\beta})$ |
 | $v_{mode}=v_{p-max}$ | $\sqrt{<v^2>(n-1)/n}$ | $\sqrt{(n-1)/(2\beta)}$ |
 
-### Initial spatial placement and size:
+### Initial placement and size:
 
 For testing bound size in obtained from simplified expression of equal gemetrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
 
