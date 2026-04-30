@@ -112,9 +112,11 @@ _conduction_:
 
 Interact probability with one preliminarly placed element inside bound is $X=((2r)/(R_b-r))^{Rn}$, so move is desribed as $Y_{1+1}=(1-X_{1+1})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probality is equal to result product. Simplification conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density $\rho_{element}=1$. For higher initial volume densities $K$ up to 40%, also filling coeficient, expression contains volume decresing correction.
 
-Placing within spherical bound using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
+**Placing within spherical bound**:
 
-For a dedicated preliminarly solution can be used "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selevted coordinates is equivalent to a uniform random distribution in the volume of a Rn dimensional ball:
+* using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
+
+* dedicated preliminarly solution "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selevted coordinates is equivalent to a uniform random distribution in the volume of a Rn dimensional ball:
 
 
 ```wolfram
