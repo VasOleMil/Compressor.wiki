@@ -106,7 +106,7 @@ Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gam
 
 **Bound size**: for testing, obtained from simplified expression of equal gemetrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
 
-$$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn(Bn-1)}{2}}, \quad R_b =  r \left(1+2\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)^{-1/Rn}\right)$$
+$$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn(Bn-1)}{2}}, \quad R_b =  r \left(1+2\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)^{-1/Rn}\right), \quad V_r=\pi^{Rn/2}/\Gamma(Rn/2+1) r^{Rn}$$
 
 _conduction_:
 
@@ -116,14 +116,15 @@ Interact probability with one preliminarly placed element inside bound is $X=((2
 
 * using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
-* dedicated preliminarly solution "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selevted coordinates is equivalent to a uniform random distribution in the volume of a Rn dimensional ball:
+* dedicated approximate solution, "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selevted coordinates is equivalent to a uniform random distribution in the volume of a $Rn$ dimensional ball :
 
+$$\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}=\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)} \Rightarrow PDF_{sphere}[Rn+2]=PDF_{ball}[Rn]$$
 
 ```wolfram
 (*=====Wolfram Language=====*)
 
 RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
-   X = Array[0.0 &, Rn]; s = 1/Sqrt[2]; S = 0.0; i = RandomInteger[{1, Rn}];
+   X = Array[0.0 &, Rn]; s = 1.0/Sqrt[2]; S = 0.0; i = RandomInteger[{1, Rn}];
    For[r = 1, r <= Rn, r++,
     X[[r]] = If[r != i, RandomReal[{-1.0, 1.0}], RandomChoice[{-1, 1}]];
     S += X[[r]]^2];
