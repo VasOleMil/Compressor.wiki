@@ -2,13 +2,14 @@
 
 
 
-Math help section:
+## Math help section:
 
 ### Common notation:
 
 * $Rn$ - space dimension
 * $Bn$ - number of elements
 * $R_b$ - spherical bound radius, units: $[meters]$
+* $kT$ - doubled element energy per dimension, units: $[joule]$
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 
@@ -88,7 +89,7 @@ $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci}
 
 ### Initial speed values:
 
-Energy $kT$, with even initial PDF, $v_k \in [0:V], k in [1:Rn]$:
+Energy $kT$, with even initial PDF, $v_k \in [0:V],\  k \in [1:Rn]$:
 
 $\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_{i,k}^2}{2}=Rn\ Bn \tfrac{k T}{2}, \quad \tfrac{1}{V}\int_{0}^{V} v^2 d v=\tfrac{1}{3}V^2$
 
