@@ -110,9 +110,11 @@ $$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn
 
 _conduction_:
 
-Interact probability with one preliminarly placed element inside bound is $X=((2r)/(R_b-r))^{Rn}$, so move is desribed as $Y_{1+1}=(1-X_{1+1})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probality is equal to result product. Simplification conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density $\rho_{element}=1$. For higher initial volume densities $K$ up to 40%, also filling coeficient, expression contains volume decreasing correction.
+Interact probability with one preliminarly placed element inside bound is $X=((2r)/(R_b-r))^{Rn}$, so move is desribed as $Y_{1+1}=(1-X_{1+1})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probality is equal to result product. Simplification conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density $\rho_{element}=1$. For higher initial volume densities $K$, also filling coeficient, expression contains volume decreasing correction.
 
 **Placing within spherical bound**:
+
+* Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analical treatment for biased by size positions. 
 
 * using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
