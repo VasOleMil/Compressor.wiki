@@ -114,12 +114,13 @@ Interact probability with one preliminarly placed element inside bound is $X=((2
 
 Placing within spherical bound using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
-For a dedicated preliminarly solution can be used "inflated cube" method, with a property: a uniform random distribution on the surface of a $Sn=Rn+2,\ An=Rn+1$  dimensional sphere without two arbitrarily selevted coordinates is equivalent to a uniform random distribution in the volume of a Rn dimensional ball:
+For a dedicated preliminarly solution can be used "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selevted coordinates is equivalent to a uniform random distribution in the volume of a Rn dimensional ball:
 
-`
+
+```wolfram
 (*=====Wolfram Language=====*)
 
-RandomSphere[Rn_: 2, Pn_: 1, Rb_: 1] := 
+RandomSphere[Rn_: 3, Pn_: 1, Rb_: 1] := 
  Module[{i, j, m, p, r, s, S, X, Xi, Xj, Pm},
   X = Array[0 &, {Pn, Rn}]; Pm = Rn; s = 1/Sqrt[2];
   For[p = 1, p <= Pn, p++, i = RandomInteger[{1, Rn}]; S = 0; 
@@ -127,13 +128,12 @@ RandomSphere[Rn_: 2, Pn_: 1, Rb_: 1] :=
     X[[p, r]] = 
      If[r != i, RandomReal[{-1, 1}], RandomChoice[{-1, 1}]]; 
     S += X[[p, r]]^2];
-   X[[p]] *= Rb/Sqrt[S];
-   For[m = 1, m <= Pm, m++,
+   X[[p]] *= Rb/Sqrt[S];    (*project point on random face to sphere   *)
+   For[m = 1, m <= Pm, m++, (*use Pi/4 random pair coordinates rotation*)
     i = RandomInteger[{1, Rn}]; j = i; 
     While[i == j, j = RandomInteger[{1, Rn}]];
     Xi = X[[p, i]];
     Xj = X[[p, j]];
-    X[[p, i]] = s (Xj - Xi);
-    X[[p, j]] = s (Xj + Xi)]]; Return[X]]
-`
+    X[[p, i]] = s (Xj - Xi); (*use Pi/4 random pair coordinates rotation*)
+    X[[p, j]] = s (Xj + Xi)]]; Return[X]];
 
