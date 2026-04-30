@@ -49,7 +49,7 @@ $$\vec{V_c}=R_c\cdot G_c\tfrac{\vec{r}}{r}=\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec
 
 ### Time change prediction: 
 
-Algebraic solution for inner and outer interaction is descriribed in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidense with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
+Algebraic solution for inner and outer interaction is described in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidence with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
 
 _solution can be expressed in explicit two parametric normalized Viète form in relative units_:
 
