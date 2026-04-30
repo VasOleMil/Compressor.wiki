@@ -122,20 +122,20 @@ Interact probability with one preliminarly placed element inside bound is $X=((2
 ```wolfram
 (*=====Wolfram Language=====*)
 
-RandomSphere[Rn_: 3, Pn_: 1, Rb_: 1] := 
- Module[{i, j, m, p, r, s, S, X, Xi, Xj, Pm},
-  X = Array[0 &, {Pn, Rn}]; Pm = Rn; s = 1/Sqrt[2];
-  For[p = 1, p <= Pn, p++, i = RandomInteger[{1, Rn}]; S = 0; 
+RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
+   X = Array[0.0 &, Rn]; s = 1/Sqrt[2]; S = 0.0; i = RandomInteger[{1, Rn}];
    For[r = 1, r <= Rn, r++,
-    X[[p, r]] = 
-     If[r != i, RandomReal[{-1, 1}], RandomChoice[{-1, 1}]]; 
-    S += X[[p, r]]^2];
-   X[[p]] *= Rb/Sqrt[S];    (*project point on random face to sphere   *)
-   For[m = 1, m <= Pm, m++, (*use Pi/4 random pair coordinates rotation*)
-    i = RandomInteger[{1, Rn}]; j = i; 
-    While[i == j, j = RandomInteger[{1, Rn}]];
-    Xi = X[[p, i]];
-    Xj = X[[p, j]];
-    X[[p, i]] = s (Xj - Xi); (*use Pi/4 random pair coordinates rotation*)
-    X[[p, j]] = s (Xj + Xi)]]; Return[X]];
+    X[[r]] = If[r != i, RandomReal[{-1.0, 1.0}], RandomChoice[{-1, 1}]];
+    S += X[[r]]^2];
+   X *= Rb/Sqrt[S];          (*project point on random face to sphere*)
+   For[r = 1, r <= Rn, r++,  (*use Pi/4 random pair coordinates rotation*)
+    i = RandomInteger[{1, Rn}]; j = i; While[i == j, j = RandomInteger[{1, Rn}]];
+    Xi = X[[i]];
+    Xj = X[[j]];
+    X[[i]] = s (Xj - Xi);
+    X[[j]] = s (Xj + Xi)]; Return[X]];
+
+RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
+
+
 
