@@ -90,7 +90,7 @@ $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci}
 
 Energy $kT$, with even initial PDF, $v\in[0:V]$:
 
-$\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_i^2}{2}=Rn\ Bn \tfrac{k T}{2}, \quad \tfrac{1}{V}\int_{0}^{V} v^2 d v=\tfrac{1}{3}V^2$
+$\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_{i,k}^2}{2}=Rn\ Bn \tfrac{k T}{2}, \quad \tfrac{1}{V}\int_{0}^{V} v^2 d v=\tfrac{1}{3}V^2$
 
 $\tfrac{1}{3} Rn\ Bn\ m\ V^2=Bn\ Rn\ kT,\quad V=\sqrt{\tfrac{3\ kT}{m}}$    
 
