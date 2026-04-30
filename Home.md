@@ -101,3 +101,17 @@ Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gam
 | $v_{rms}=\sqrt{<v^2>}$ | $\sqrt{\sum_{i=1}^N v_i^2/N}$ | $\sqrt{n/(2\beta)}$ | 
 | $v_{mean}=\mu$ | $\sum_{i=1}^N  \|v_i\| / N $ | $\Gamma((n+1)/2)/(\Gamma(n/2)\sqrt{\beta})$ |
 | $v_{mode}=v_{p-max}$ | $\sqrt{<v^2>(n-1)/n}$ | $\sqrt{(n-1)/(2\beta)}$ |
+
+### Initial spatial placement and size:
+
+For testing bound size in obtained from simplified expression of equal gemetrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
+
+$$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn(Bn-1)}{2}}$$
+
+$$ R_b =  r \left(1+2\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)^{-1/Rn}\right)$$
+
+
+
+_conduction_:
+
+Interact probability with one preliminarly placed element inside bound is $X=((2r)/(R_b-r))^{Rn}$, so move is desribed as $Y_{1+1}=(1-X_{1+1})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probality is equal to result product. Simplification conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density $\rho_{element}=1$. For higher initial volume densities $K$ up to 40%, also filling coeficient, expression contains volume decresing correction.
