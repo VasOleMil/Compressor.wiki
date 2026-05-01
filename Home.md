@@ -114,13 +114,7 @@ Interact probability with one preliminarly placed element inside bound is $X_{1,
 
 **Placing within spherical bound**:
 
-* Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, overall possible $K$ decreases with dimention value growth: 
-
-$$1 + \frac{N}{K} = \left(\frac{3}{2}\right)^{Rn},\quad Rn=2k,\ k\in \mathbb{N}$$
-
-_conduction_:
-
-Note central element volume as $V$, then for coordination number $N$ and volume density $K$, bound volume expressed as sum: $V+N\ V/K=(3/2)^{Rn}\ V$ since containing sphere is $3/2\ r$, $r$ - element radius. Rough estimation coordination number function $N(Rn)$ is exponential, so volume density $K$ lessens respectively. 
+* Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, overall possible $K$ decreases with dimention value growth. 
 
 * using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
