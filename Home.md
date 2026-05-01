@@ -95,9 +95,9 @@ For a compression tasks when back scatter is not detectable by calculation, can 
 
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}r_k, \quad \vec{v}_{jr}=\tfrac{(\vec{v}_j \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_j \cdot \vec{r})=\sum_{k=1}^{Rn}v_{jk}r_k$$
 
-$$\vec{v}_{i} += M_p(2\ M_j *\vec{v}_{jr}+ M_m \vec{v}_{ir})-\vec{v}_{ir}$$
+$$\vec{v}_{i} += M_p(2\ M_{jc} *\vec{v}_{jr}+ M_m \vec{v}_{ir})-\vec{v}_{ir}=M_{jc}\ M_p(2 \vec{v}_{jr}- \vec{v}_{ir})$$
 
-$$\vec{v}_{j} += M_p(2\ M_i *\vec{v}_{ir}- M_m \vec{v}_{jr})-\vec{v}_{jr}$$
+$$\vec{v}_{j} += M_p(2\ M_{ic} *\vec{v}_{ir}- M_m \vec{v}_{jr})-\vec{v}_{jr}=M_{ic}\ M_p(2 \vec{v}_{ir}+ \vec{v}_{jr})$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_m=(M_{ic}-M_{jc}),\ M_p=1/(M_{ic}+M_{jc})$$
 
