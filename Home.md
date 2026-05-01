@@ -120,7 +120,7 @@ $$1 + \frac{N}{K} = \left(\frac{3}{2}\right)^{Rn},\quad Rn=2k,\ k\in \mathbb{N}$
 
 _conduction_:
 
-Note central element volume as $V$, then for coordination number $N$ and volume density $K$, bound volume exressed as sum: $V+N\ V/K=(3/2)^{Rn}\ V$ since containing sphere is $3/2\ r$, $r$ - element radius. Rough estimation coordination number function $N(Rn)$ is exponential, so volume density $K$ lessens respectively to lower relation result growth to power function. 
+Note central element volume as $V$, then for coordination number $N$ and volume density $K$, bound volume expressed as sum: $V+N\ V/K=(3/2)^{Rn}\ V$ since containing sphere is $3/2\ r$, $r$ - element radius. Rough estimation coordination number function $N(Rn)$ is exponential, so volume density $K$ lessens respectively to lower relation result growth to power function. 
 
 * using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
