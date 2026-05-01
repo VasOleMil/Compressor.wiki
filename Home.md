@@ -120,7 +120,7 @@ $$1 + \frac{N}{K} = \left(\frac{3}{2}\right)^{Rn},\quad Rn=2k,\ k\in \mathbb{N}$
 
 _conduction_:
 
-Note central element volume as V, then for coordination number N and volume density K is: $V+Bn\ V/K=(3/2)^{Rn}\ V$ since containing sphere is $3/2\ r$, $r$ - element radius.
+Note central element volume as V, then for coordination number N and volume density K is: $V+N\ V/K=(3/2)^{Rn}\ V$ since containing sphere is $3/2\ r$, $r$ - element radius.
 
 * using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
