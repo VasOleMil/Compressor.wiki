@@ -91,7 +91,7 @@ $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci}
 
 For a compression tasks when back scatter is not detectable by calculation, can be used classic elastic scattering. At the moment of collision squared distance defined by radii, that simplification allows have it quickly, as well as non squared value. Additionally this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic mistake of one sign become less comulative. 
 
-**Functions**: $void\quad EmtsCollEE(void),\quad Real\quad ElintC[i,j]$ 
+**Functions**: $void\quad EmtsCollEE(void),\quad Null \quad ElintC[i,j]$ 
 
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}r_k, \quad \vec{v}_{jr}=\tfrac{(\vec{v}_j \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_j \cdot \vec{r})=\sum_{k=1}^{Rn}v_{jk}r_k$$
 
