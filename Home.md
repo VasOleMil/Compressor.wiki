@@ -96,7 +96,7 @@ $\sum_{k=1}^{Rn}\sum_{i=1}^{Bn}\tfrac{m_i v_{i,k}^2}{2}=Rn\ Bn \tfrac{k T}{2}, \
 $\tfrac{1}{3} Rn\ Bn\ m\ V^2=Bn\ Rn\ kT,\quad V=\sqrt{\tfrac{3\ kT}{m}}$    
 
 Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gamma(n/2),\quad \beta=m/(2kT)$ do not provide initially agreed directions, $n$ - notates space dimension. For the case of statistical tasks it will also require some time to mixture, therefore simple even PDF $p(v,\beta,n)=1/V$ was used. Table for quick reference on values and its approximation for test if mixturing is enough. 
-| Name| Approximation | Value |
+| Name| Approximation | Value, ($Rn\to n,\ Bn\to N$) |
 | --- | --- | --- |
 | $v_{rms}=\sqrt{<v^2>}$ | $\sqrt{\sum_{i=1}^N v_i^2/N}$ | $\sqrt{n/(2\beta)}$ | 
 | $v_{mean}=\mu$ | $\sum_{i=1}^N  \|v_i\| / N $ | $\Gamma((n+1)/2)/(\Gamma(n/2)\sqrt{\beta})$ |
@@ -116,12 +116,12 @@ Interact probability with one preliminarly placed element inside bound is $X=((2
 
 * Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analical treatment for biased by size positions. 
 
-* using even distribution in cube requires $V_{cube}/V_{ball}=2^{Rn}\ \Gamma(Rn/2+1)/\pi^{Rn/2}$ increasing complexity on number of generetated positions. 
+* using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
-| | | | | | | | | | |
-| --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- |
-| $Rn$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| $V_{cube}/V_{ball}$ | 1.27 | 1.91 | 3.24 | 6.08 | 12.38 | 27.09 | 63.07 | 155.22 | 401.54 |
+| $Rn \to n$ | | | | | | | | | | |
+| :--- | :---: | :---: | :---: |  :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| $\tfrac{V_{cube}}{V_{ball}}=\tfrac{2^{n}}{pi^{\tfrac{n}{2}}} \Gamma\left(\tfrac{n}{2}+1\right)$ | 1.00 | 1.27 | 1.91 | 3.24 | 6.08 | 12.38 | 27.09 | 63.07 | 155.22 | 401.54 |
 
 
 * dedicated approximate solution, "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn$ dimensional ball :
