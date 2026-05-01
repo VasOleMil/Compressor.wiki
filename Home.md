@@ -89,7 +89,7 @@ $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci}
 
 ### Scattering functions:
 
-For a compression tasks when back scatter has not detectable by calculation, can be used classic elastic scattering. At the moment of collision squared distance defined by radii, that simplification allows have it quickly, as well as non squared value. Additionally this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic of one sign become less comulative. 
+For a compression tasks when back scatter is not detectable by calculation, can be used classic elastic scattering. At the moment of collision squared distance defined by radii, that simplification allows have it quickly, as well as non squared value. Additionally this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic mistake of one sign become less comulative. 
 
 **Functions**: $void\quad EmtsCollEE(void),\quad Real\quad ElintC[i,j]$ 
 
