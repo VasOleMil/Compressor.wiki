@@ -87,6 +87,22 @@ $VV=aa\ RS,\quad RV=ae\ RS,\quad RR=ee\ RS$
 
 $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci})^2$
 
+### Scattering functions:
+
+For a compression tasks when back scatter has not detectable by calculation, can be used classic elastic scattering. At the moment of collision squared distance defined by radii, that simplification allows have it quickly, as well as non squared value. Additionally this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic of one sign become less comulative. 
+
+**Functions**: $void\quad EmtsCollEE(void),\quad Real\quad ElintC[i,j]$ 
+
+$$\vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}r_k, \quad \vec{v}_{jr}=\tfrac{(\vec{v}_j \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_j \cdot \vec{r})=\sum_{k=1}^{Rn}v_{jk}r_k$$
+
+$$\vec{v}_{i} += M_p(2\ M_j *\vec{v}_{jr}+ M_m \vec{v}_{ir})-\vec{v}_{ir}$$
+
+$$\vec{v}_{j} += M_p(2\ M_i *\vec{v}_{ir}- M_m \vec{v}_{jr})-\vec{v}_{jr}$$
+
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_m=(M_{ic}-M_{jc}),\ M_p=1/(M_{ic}+M_{jc})$$
+
+
+
 ### Initial speed values:
 
 Energy $kT$, with even initial PDF, $v_k \in [0:V],\  k \in [1:Rn]$:
@@ -132,17 +148,17 @@ $$\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}=\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)} \Ri
 (*=====Wolfram Language=====*)
 
 RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
-   X = Array[0.0 &, Rn]; s = 1.0/Sqrt[2]; S = 0.0; i = RandomInteger[{1, Rn}];
+   X = Array[0.0 &, Rn]; s = N[1/Sqrt[2]]; S = 0.0; i = RandomInteger[{1, Rn}];
    For[r = 1, r <= Rn, r++,
     X[[r]] = If[r != i, RandomReal[{-1.0, 1.0}], RandomChoice[{-1, 1}]];
     S += X[[r]]^2];
-   X *= Rb/Sqrt[S];          (*project point on random face to sphere*)
+   X *= 1.0/Sqrt[S];          (*project point on random face to sphere*)
    For[r = 1, r <= Rn, r++,  (*use Pi/4 random pair coordinates rotation*)
     i = RandomInteger[{1, Rn}]; j = i; While[i == j, j = RandomInteger[{1, Rn}]];
     Xi = X[[i]];
     Xj = X[[j]];
     X[[i]] = s (Xj - Xi);
-    X[[j]] = s (Xj + Xi)]; Return[X]];
+    X[[j]] = s (Xj + Xi)]; Return[Rb*X]];
 
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 
