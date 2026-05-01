@@ -118,14 +118,11 @@ Interact probability with one preliminarly placed element inside bound is $X=((2
 
 * using even distribution in cube requires $V_{cube}/V_{ball}=2^{Rn}\ \Gamma(Rn/2+1)/\pi^{Rn/2}$ increasing complexity on number of generetated positions. 
 
-<div style="display: flex; justify-content: center;">
-
 | | | | | | | | | | |
 | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- |
 | $Rn$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | $V_{cube}/V_{ball}$ | 1.27 | 1.91 | 3.24 | 6.08 | 12.38 | 27.09 | 63.07 | 155.22 | 401.54 |
 
-</div>
 
 * dedicated approximate solution, "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn$ dimensional ball :
 
