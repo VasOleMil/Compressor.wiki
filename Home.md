@@ -114,7 +114,7 @@ Interact probability with one preliminarly placed element inside bound is $X_{1,
 
 **Placing within spherical bound**:
 
-* Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, overall possible $K$% decreases with dimention value growth: 
+* Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, overall possible $K$ decreases with dimention value growth: 
 
 $$1 + \frac{N}{K} = \left(\frac{3}{2}\right)^{Rn},\quad Rn=2k,\ k\in \mathbb{N}$$
 
