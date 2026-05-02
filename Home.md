@@ -93,7 +93,7 @@ For a compression tasks when back scatter is not detectable by calculation, can 
 
 **Functions**: $void\quad EmtsCollEE(void),\quad Null \quad ElintC[i,j]$ 
 
-$$\vec{v}_{ijr}=\tfrac{(\vec{v}_ij \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
+$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
 
 $$\vec{v}_{i} += M_p(2\ m_{jc}\ \vec{v}_{jr}- M_m \vec{v}_{ir})-\vec{v}_{ir}=2\ m_{jc}\ M_p(\vec{v}_{jr}-\vec{v}_{ir})=+2\ m_{jc}\ M_p\vec{v}_{ijr}$$
 
