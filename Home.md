@@ -13,7 +13,7 @@
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 
-### Elements sizing:
+**Elements sizing**:
 
 * $G_c$ or $\alpha=const$ - relative changes speed, units: $[1/second]$
 * $R_c=const$ - initial radius at current changes speed, units: $[meters]$
@@ -29,7 +29,7 @@ _conduction_:
 
 $$R(t+dt)=R_c (1+\alpha\cdot  t)+R_c\cdot \alpha\cdot  dt=R_c (1+\alpha\cdot  t)\left(1+\tfrac{\alpha}{(1+\alpha\cdot t)}dt\right)=R(t)(1+G_t\cdot dt)$$
 
-### Vector notation:
+**Vector notation**:
 
 * scalar products:
 
