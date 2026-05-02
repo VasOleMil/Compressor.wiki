@@ -120,7 +120,7 @@ Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gam
 
 ### Initial placement and size:
 
-**Functions**: $Vc[kT,\ Tt],\ Vs[...],\ Vt[...],\ Vd[...]$
+**Functions**: $Vc[kT,\ Tt],\ Vd[...],\ Vs[...],\ Vt[...]$
 
 **Bound size**: for testing, radius is obtained from simplified expression of equal gemetrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
 
