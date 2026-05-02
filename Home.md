@@ -41,7 +41,7 @@ $$\vec{r}=\vec{r}_{ij}=\vec{r}_j-\vec{r}_i, \quad (\vec{n} \cdot \vec{r})=0, \qu
 
 * speed vector, radial and normal portion:
 
-$$\vec{v}_i=\vec{v}_{ir}+\vec{v}_{in},\quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{r}\tfrac{\vec{r}}{r}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad \vec{v}_{in}= (\vec{v}_i \cdot \vec{n})\cdot \vec{n}=\vec{v}_i-\vec{v}_{ir}$$
+$$\vec{v}_i=\vec{v}_{ir}+\vec{v}_{in},\quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{r}\tfrac{\vec{r}}{r}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad \vec{v}_{in}=\vec{v}_i-\vec{v}_{ir}= (\vec{v}_i \cdot \vec{n})\cdot \vec{n}$$
 
 * element`s surface sizing speed, collinear to radial vector:
 
