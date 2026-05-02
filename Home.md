@@ -99,7 +99,7 @@ $$\vec{v}_{i} += M_p(2\ m_{jc} *\vec{v}_{jr}- M_m \vec{v}_{ir})-\vec{v}_{ir}=2\ 
 
 $$\vec{v}_{j} += M_p(2\ m_{ic} *\vec{v}_{ir}+ M_m \vec{v}_{jr})-\vec{v}_{jr}=2\ m_{ic}\ M_p(\vec{v}_{ir}-\vec{v}_{jr})=-2\ m_{ic}\ M_p\vec{v}_{ijr}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_m=(m_{jc}-m_{ic}),\ M_p=1/(m_{jc}+m_{ic})$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\ M_m=(m_{jc}-m_{ic})$$
 
 
 ### Initial speed values:
