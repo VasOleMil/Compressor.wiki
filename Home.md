@@ -14,7 +14,7 @@
 * $R_b$ - spherical bound radius, units: $[meters]$
 * $kT$ - doubled element energy per dimension, units: $[joule]$
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
-* $K$ - filling coefficent or volume density, $\rho_{element}=1, K=\rho_{V_b}}$, units: $[relative]$
+* $K$ - filling coefficent or volume density, $\rho(element)=1, K=\rho(V_b)$, units: $[relative]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 
 **Elements sizing**:
@@ -133,7 +133,7 @@ $$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn
 
 _conduction_:
 
-Interact probability with one preliminarily placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is described as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probability is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density ($\rho_{element}=1$, also filling coefficient  $K$). For higher initial volume densities expression contains unoccupied volume decreasing correction.
+Interact probability with one preliminarily placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is described as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probability is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density $K$. For higher initial volume densities expression contains unoccupied volume decreasing correction.
 
 **Placing within spherical bound**:
 
