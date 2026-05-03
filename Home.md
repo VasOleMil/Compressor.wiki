@@ -149,7 +149,7 @@ Interact probability with one preliminarily placed element inside bound is $X_{1
 
 * dedicated approximate solution, "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn \ge 2$ dimensional ball:
 
-$$\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}=\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)}\ \Rightarrow\ PDF_{sphere}[Rn+2]=PDF_{ball}[Rn]$$
+$$\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)}=\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}\ \Rightarrow\ PDF_{ball}[Rn]=PDF_{sphere}[Rn+2]$$
 
 $$PDF_{sphere}\left(Rn,\tfrac{x}{Rb}\right)=\tfrac{\Gamma[Rn/2]}{\sqrt{\pi}\ \Gamma[(Rn-1)/2]} \left(1-\left(\tfrac{x}{Rb}\right)^2\right)^{(Rn-3)/2},\quad Rn_{sphere} > 3,\ x \in [-Rb:+Rb]$$
 
