@@ -1,6 +1,9 @@
 # Welcome to the Compressor wiki!
 
+**Smart optimization** using linked lists for times storage, reduces calculation complexity from square to near linear on number of elements, with complete physicity. Number of stored non zero times defined by cylinder of radius $3/2\ r_{element}, and maximal move length about $2R_{bound}$. For rare volume densities $K=1%$ together with $N$ times related to bound interaction for thousand elements is about $N$. While in close packed state there is a way reduce number to $N$ using mean free length. Therefore, summary quantity of times in smart optimization to get next step is about $N$, with all preservation of elastic scattering physics. Linked list is necessary for sparse manipulation, because of random minimal time position, removing from sequence do not change placing of other stored times. 
 
+**Simple optimization** is time step prediction for $N(N-1)/2$ pairs of elements. Triple or higher particle interaction is not supported correctly, procedure will process cluster consequently by pairs. Due to calculation simplicity, it is good alternative method to verify smart results, for example by using variation of sizing near inspected filling coefficient $K$.
+ 
 
 ## Math help section:
 
@@ -11,6 +14,7 @@
 * $R_b$ - spherical bound radius, units: $[meters]$
 * $kT$ - doubled element energy per dimension, units: $[joule]$
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
+* $K$ - filling coefficent or volume density, $\rho_{element}=1, K=\rho_{V_b}}$, units: $[relative]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 
 **Elements sizing**:
@@ -90,7 +94,8 @@ $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 ### Scattering functions:
 
 For a compression tasks when back scatter is not detectable by calculation, can be used classic elastic scattering. At the moment of collision distance defined by radii, that simplification provide quicker calculation, as well as squared value. 
-Additionally this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic mistake of major one sign become less comulative, therefore variation can be used with other zero drift $kT$ maintaners.
+Additionally, this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic mistake of major one sign becomes less cumulative, therefore variation can be used with other zero drift $kT$ maintainers.
+
 
 **Functions**: $void\quad EmtsCollEE(void),\quad Null \quad ElintC[i,j]$ 
 
@@ -128,7 +133,7 @@ $$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn
 
 _conduction_:
 
-Interact probability with one preliminarly placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is desribed as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probality is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density ($\rho_{element}=1$, also filling coeficient  $K$). For higher initial volume densities expression contains unoccupied volume decreasing correction.
+Interact probability with one preliminarily placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is described as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probability is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density ($\rho_{element}=1$, also filling coefficient  $K$). For higher initial volume densities expression contains unoccupied volume decreasing correction.
 
 **Placing within spherical bound**:
 
