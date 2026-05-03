@@ -147,7 +147,7 @@ Interact probability with one preliminarily placed element inside bound is $X_{1
 | $\tfrac{V_{cube}}{V_{ball}}=\tfrac{2^{n}}{\pi^{\tfrac{n}{2}}} \Gamma\left(\tfrac{n}{2}+1\right)$ | 1.00 | 1.27 | 1.91 | 3.24 | 6.08 | 12.38 | 27.09 | 63.07 | 155.22 | 401.54 |
 
 
-* dedicated approximate solution, "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn$ dimensional ball :
+* dedicated approximate solution, "inflated cube" method, with a property: a uniform random distribution on the surface of a $S_n =Rn+2,\ A_n =Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn \ge 2$ dimensional ball:
 
 $$\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}=\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)}\ \Rightarrow\ PDF_{sphere}[Rn+2]=PDF_{ball}[Rn]$$
 
