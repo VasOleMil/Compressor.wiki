@@ -139,15 +139,14 @@ Interact probability with one preliminarily placed element inside bound is $X_{1
 
 * Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, and decreases with dimension value growth. 
 
-* using even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
+* Even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
 | $Rn \to n$ | | | | | | | | | | |
 | :--- | :---: | :---: | :---: |  :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | $\tfrac{V_{cube}}{V_{ball}}=\left(\tfrac{4}{\pi}\right)^{n/2} \Gamma\left(n/2+1\right)$ | 1.00 | 1.27 | 1.91 | 3.24 | 6.08 | 12.38 | 27.09 | 63.07 | 155.22 | 401.54 |
 
-
-* dedicated approximate solution, "inflated cube" method, with a [property](https://uk.wikipedia.org/w/index.php?curid=4932525#Густина_розподілу_по_координаті): a uniform random distribution on the surface of a $S_n\ =\ Rn+2$, $A_n\ =\ Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn \ge 2$ dimensional ball:
+* Dedicated approximate solution, "inflated cube" method, with a [property](https://uk.wikipedia.org/w/index.php?curid=4932525#Густина_розподілу_по_координаті): a uniform random distribution on the surface of a $S_n\ =\ Rn+2$, $A_n\ =\ Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn \ge 2$ dimensional ball:
 
 $$\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)}=\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}\ \Rightarrow\ PDF_{ball}[Rn]=PDF_{sphere}[Rn+2]$$
 
