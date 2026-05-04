@@ -117,6 +117,20 @@ $$\vec{v}_{i} += -2\ \vec{v}_{ir}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
+Sizing case for compression tasks, physical low is not developped, simple cases like initially static elements requires transfer of mutual sufrace speed to elements center. With low event probability and minimizing speeds maintenace makes processing conditional, only cases for back scatter explicitely changes energy. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. 
+
+**Functions, b-e sizing**: $void\quad EmtsCollBS(void),\quad Null \quad EoutS[i]$ 
+
+Reflecion of radial component, using e-e result, heavy bound $m_i \to \inf$, $v_i=0$, $r_i=0$, with final $j\to i$ substitution: 
+
+$$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
+
+$$\vec{v}_{i} -= \begin{cases} 
+      2\ \vec{v}_{ir}           & rv + r\cdot V_c <0 \\
+      1\ \vec{v}_{ir}-\vec{V}_c & rv + r\cdot V_c >0
+  \end{cases}$$
+
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
 ### Initial speed values:
 
