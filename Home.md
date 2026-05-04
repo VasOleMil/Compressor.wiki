@@ -97,7 +97,7 @@ For a compression tasks when back scatter is not detectable by calculation, can 
 Additionally, this step lessens energy drift, since positioning may be as near inner or outer, resulting systematic mistake of major one sign becomes less cumulative, therefore variation can be used with other zero drift $kT$ maintainers.
 
 
-**Functions**: $void\quad EmtsCollEE(void),\quad Null \quad ElintC[i,j]$ 
+**Functions, e-e elastic **: $void\quad EmtsCollEE(void),\quad Null \quad ElintC[i,j]$ 
 
 $$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
 
@@ -106,6 +106,16 @@ $$\vec{v}_{i} += M_p(2\ m_{jc}\ \vec{v}_{jr}- M_m \vec{v}_{ir})-\vec{v}_{ir}=2\ 
 $$\vec{v}_{j} += M_p(2\ m_{ic}\ \vec{v}_{ir}+ M_m \vec{v}_{jr})-\vec{v}_{jr}=2\ m_{ic}\ M_p(\vec{v}_{ir}-\vec{v}_{jr})=-m_{ic}\cdot 2\ M_p\vec{v}_{ijr}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\ M_m=(m_{jc}-m_{ic})$$
+
+**Functions, b-e elastic **: $void\quad EmtsCollBE(void),\quad Null \quad EoutC[i]$ 
+
+Reflecion of radial component, using heavy bound limit $M_i \to \inf$, $v_i=0$, $r_i=0$, with $j\to i$ substitution in e-e result: 
+
+$$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
+
+$$\vec{v}_{i} += -2\ \vec{v}_{ir}$$
+
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
 
 ### Initial speed values:
