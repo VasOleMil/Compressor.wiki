@@ -119,18 +119,18 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
 **Sizing** case for compression tasks, physical low is not developed for hard bodies, simple cases like initially static elements requires refering of mutual sufrace speed to elements center. With low event probability and minimizing speeds maintenace makes processing conditional, only cases for back scatter explicitely changes energy. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. 
 
-**Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$ 
+**Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$, _draft!!!_  
 
-$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
+$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}, \vec{V}_{ijc}=\vec{V}_{jc}-\vec{V}_{ic}$$
 
 $$\vec{v}_{i} += \begin{cases} 
       m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
-      m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
+      m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv - r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
   \end{cases}$$
 
 $$\vec{v}_{j} -= \begin{cases} 
       m_{ic}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
-      m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
+      m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv - r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
   \end{cases}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=R_{c}\cdot G_c$$
