@@ -121,17 +121,18 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
 **Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$ 
 
-_draft section !!!_
+$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k$$
 
-$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
+$$\vec{v}_{i} += \begin{cases} 
+      2\ m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
+      1\ m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic})\right) < 0
+  \end{cases}, \quad 
+  \vec{v}_{j} -= \begin{cases} 
+      2\ m_{ic}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
+      1\ m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic})\right) < 0
+  \end{cases}$$
 
-back scatter case
-
-$$\vec{v}_{i} += M_p\left(2\ m_{jc}(\vec{v}_{jr}-\vec{V}_{jc})- M_m(\vec{v}_{ir}+\vec{V}_{ic})\right)-\vec{v}_{ir}=+m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right)$$
-
-$$\vec{v}_{j} += M_p\left(2\ m_{ic}(\vec{v}_{ir}+\vec{V}_{ic})+ M_m(\vec{v}_{jr}-\vec{V}_{jc})\right)-\vec{v}_{jr}=-m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right)$$
-
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\ M_m=(m_{jc}-m_{ic})$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic})$$
 
 **Functions, b-e sizing**: $void\quad EmtsCollBS(void),\quad Null \quad EoutS[i]$ 
 
