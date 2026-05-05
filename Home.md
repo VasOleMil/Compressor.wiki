@@ -140,8 +140,8 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
 
 $$\vec{v}_{i} -= \begin{cases} 
-      2\ \vec{v}_{ir}             & ,\ rv > 0 \\
-      1\ \vec{v}_{ir}+\vec{V}_c   & ,\ rv + r\cdot V_c > 0
+      2\ \vec{v}_{ir}          & ,\ rv > 0 \\
+      \vec{v}_{ir}+\vec{V}_c   & ,\ rv + r\cdot V_c > 0
   \end{cases}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=R_{c}\cdot G_c$$
