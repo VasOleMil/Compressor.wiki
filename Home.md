@@ -126,8 +126,9 @@ $$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \v
 $$\vec{v}_{i} += \begin{cases} 
       2\ m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
       1\ m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
-  \end{cases}, \quad 
-  \vec{v}_{j} -= \begin{cases} 
+  \end{cases}$$
+
+$$\vec{v}_{j} -= \begin{cases} 
       2\ m_{ic}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
       1\ m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
   \end{cases}$$
