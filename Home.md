@@ -121,7 +121,7 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
 **Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$ 
 
-$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k$$
+$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
 
 $$\vec{v}_{i} += \begin{cases} 
       m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
@@ -133,7 +133,7 @@ $$\vec{v}_{j} -= \begin{cases}
       m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic})$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=R_{c}\cdot G_c$$
 
 **Functions, b-e sizing**: $void\quad EmtsCollBS(void),\quad Null \quad EoutS[i]$ 
 
@@ -144,7 +144,7 @@ $$\vec{v}_{i} -= \begin{cases}
       1\ \vec{v}_{ir}+\vec{V}_c   & ,\ rv + r\cdot V_c > 0
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=R_{ic}\cdot G_c$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=R_{c}\cdot G_c$$
 
 ### Initial speed values:
 
