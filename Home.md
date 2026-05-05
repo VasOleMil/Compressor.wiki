@@ -141,7 +141,7 @@ $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec
 
 $$\vec{v}_{i} -= \begin{cases} 
       2\ \vec{v}_{ir}            & ,\ rv > 0 \\
-      -(\vec{V}_c+\vec{v}_{ir})  & ,\ rv + r\cdot V_c > 0
+      -(\vec{v}_{ir}+\vec{V}_c)  & ,\ rv + r\cdot V_c > 0
   \end{cases}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=R_{c}\cdot G_c$$
