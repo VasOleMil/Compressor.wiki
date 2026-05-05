@@ -124,13 +124,13 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 $$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k$$
 
 $$\vec{v}_{i} += \begin{cases} 
-      2\ m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
-      1\ m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
+      m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
+      m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
   \end{cases}$$
 
 $$\vec{v}_{j} -= \begin{cases} 
-      2\ m_{ic}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
-      1\ m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
+      m_{ic}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
+      m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-(\vec{V}_{jc}+\vec{V}_{ic})\right) & ,\ rv + r(\vec{V}_{jc}+\vec{V}_{ic}) < 0
   \end{cases}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic})$$
