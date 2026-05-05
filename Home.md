@@ -128,7 +128,7 @@ $$\vec{v}_{i} -= \begin{cases}
       1\ \vec{v}_{ir}+\vec{V}_c   & ,\ rv + r\cdot V_c > 0
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=R_{ic}\cdot G_c$$
 
 ### Initial speed values:
 
