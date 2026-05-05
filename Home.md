@@ -119,6 +119,18 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
 **Sizing** case for compression tasks, physical low is not developed for hard bodies, simple cases like initially static elements requires refering of mutual sufrace speed to elements center. With low event probability and minimizing speeds maintenace makes processing conditional, only cases for back scatter explicitely changes energy. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. 
 
+**Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$ 
+
+_draft section !!!_
+
+$$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{v}_{ir}=\tfrac{(\vec{v}_i \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
+
+$$\vec{v}_{i} += M_p\left(2\ m_{jc}(\vec{v}_{jr}-\vec{V}_{jc})- M_m(\vec{v}_{ir}+\vec{V}_{ic})\right)-\vec{v}_{ir}=2\ m_{jc}\ M_p(\vec{v}_{jr}-\vec{v}_{ir})=+m_{jc}\cdot 2\ M_p\vec{v}_{ijr}$$
+
+$$\vec{v}_{j} += M_p\left(2\ m_{ic}(\vec{v}_{ir}+\vec{V}_{ic})+ M_m(\vec{v}_{jr}-\vec{V}_{jc})\right)-\vec{v}_{jr}=2\ m_{ic}\ M_p(\vec{v}_{ir}-\vec{v}_{jr})=-m_{ic}\cdot 2\ M_p\vec{v}_{ijr}$$
+
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\ M_m=(m_{jc}-m_{ic})$$
+
 **Functions, b-e sizing**: $void\quad EmtsCollBS(void),\quad Null \quad EoutS[i]$ 
 
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
