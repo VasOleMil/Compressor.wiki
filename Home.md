@@ -146,7 +146,7 @@ $$\vec{v}_{i} -= \begin{cases}
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ R_{c}\cdot G_c,\ \gamma=1.01$$
 
-calculus parameter $\gamma$ introduced to prevent sliding that stops time evolution, since given procedure just maintains minimal $V_c$ in sizing interaction. 
+calculus parameter $\gamma$ introduced to prevent sliding that stops time evolution, since given procedure just maintains minimal $V_c\ge 0$ in growing interaction. 
 
 ### Initial speed values:
 
