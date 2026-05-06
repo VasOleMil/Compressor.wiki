@@ -144,7 +144,9 @@ $$\vec{v}_{i} -= \begin{cases}
       (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > -r\cdot V_c 
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=R_{c}\cdot G_c$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ R_{c}\cdot G_c,\ \gamma=1.01$$
+
+Calculus parameter $\gamma$ introduced to prevent sliding that stops time evolution.
 
 ### Initial speed values:
 
