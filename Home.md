@@ -144,9 +144,9 @@ $$\vec{v}_{i} -= \begin{cases}
       (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > -r\cdot V_c 
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ R_{c}\cdot G_c \ge 0,\ \gamma=1.01$$
+$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{c}\cdot G_c) \ge 0,\ \gamma=1.01$$
 
-calculus parameter $\gamma$ introduced to prevent sliding that stops time evolution, since given procedure simply maintains minimal distancing speed $V_c$ in back scatter interaction. 
+parameter $\gamma$ introduced to prevent possible sliding that stops time evolution, since given procedure simply maintains minimal distancing speed $V_c$ in back scatter interaction. 
 
 ### Initial speed values:
 
