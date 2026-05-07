@@ -120,7 +120,7 @@ $$\begin{cases}
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
-**Sizing** case for compression tasks, physicity is not developed for growing hard bodies, simple cases like initially static elements requires refer mutual sufrace speed to elements center. With low back scatter probability and minimizing speeds maintenace, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintainanceof minimal distancing speed $V_c$ in back scatter interaction: 
+**Sizing** case for compression tasks, physicity is not developed for growing hard bodies, simple cases like initially static elements requires refer mutual sufrace speed to elements center. With low back scatter probability and minimizing speeds maintenace, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintainance of minimal distancing speed $V_c$ in back scatter interaction: 
 
 **Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$
 
