@@ -146,7 +146,7 @@ $$\vec{v}_{i} -= \begin{cases}
 
 $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{ic}\cdot G_c)$$
 
-_parameter $\gamma$ introduced to prevent possible sliding that stops time evolution._
+parameter $\gamma$ introduced to prevent possible sliding that stops time evolution.
 
 ### Initial speed values:
 
