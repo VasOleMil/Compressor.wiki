@@ -114,8 +114,8 @@ Reflecion of radial component, using e-e result, heavy bound $m_i \to \inf$, $v_
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
 
 $$\begin{cases} 
-      \vec{v}_{i} += -2\ \vec{v}_{ir}        &(elastic\ rejection) \\ 
-      \vec{v}_{i} = \vec{r}/r |\vec{v}_{i} | &(central\ rejection) 
+      \vec{v}_{i} += -2\ \vec{v}_{ir}        &(elastic\quad rejection) \\ 
+      \vec{v}_{i} = \vec{r}/r |\vec{v}_{i} | &(central\quad rejection) 
   \end{cases}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
@@ -130,9 +130,9 @@ $$\begin{cases}
       \vec{v}_{i} += m_{jc}\cdot M_p\cdot V \\ 
       \vec{v}_{j} -= m_{ic}\cdot M_p\cdot V
   \end{cases} \quad V=\begin{cases} 
-      2\ \vec{v}_{ijr}              & ,\ rv < + r\ V_{ijc},\ Gc <  0 \\ 
-      2\ \vec{v}_{ijr}              & ,\ rv < - r\ V_{ijc},\ Gc\ge 0 \\
-      (\vec{v}_{ijr}-\vec{V}_{ijc}) & ,\ rv < + r\ V_{ijc},\ Gc >  0
+      2\ \vec{v}_{ijr}              & ,\ rv < + r\ V_{ijc},\ G_c  <  0 \\ 
+      2\ \vec{v}_{ijr}              & ,\ rv < - r\ V_{ijc},\ G_c \ge 0 \\
+      (\vec{v}_{ijr}-\vec{V}_{ijc}) & ,\ rv < + r\ V_{ijc},\ G_c  >  0
   \end{cases}$$
 
 $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=(R_{c}\cdot G_c)$$
@@ -142,9 +142,9 @@ $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
 
 $$\vec{v}_{i} -= \begin{cases} 
-      2\ \vec{v}_{ir}           & ,\ rv > - r\cdot V_c,\ G_c < 0  ,\  \gamma=1.00 \\      
-      2\ \vec{v}_{ir}           & ,\ rv > + r\cdot V_c,\ G_c \ge 0,\  \gamma=1.01 \\
-      (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > - r\cdot V_c,\ G_c > 0  ,\  \gamma=1.01   
+      2\ \vec{v}_{ir}           &\ ,\ rv > - r\cdot V_c,\ G_c < 0  ,\  \gamma=1.00 \\      
+      2\ \vec{v}_{ir}           &\ ,\ rv > + r\cdot V_c,\ G_c \ge 0,\  \gamma=1.01 \\
+      (\vec{v}_{ir}+\vec{V}_c)  &\ ,\ rv > - r\cdot V_c,\ G_c > 0  ,\  \gamma=1.01   
   \end{cases}$$
 
 $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{ic}\cdot G_c)$$
