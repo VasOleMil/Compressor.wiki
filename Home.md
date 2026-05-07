@@ -140,12 +140,12 @@ $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
 
 $$\vec{v}_{i} -= \begin{cases} 
-      2\ \vec{v}_{ir}           & ,\ rv > -r\cdot V_c,\ V_c < 0   \\      
-      2\ \vec{v}_{ir}           & ,\ rv > +r\cdot V_c,\ V_c \ge 0 \\
-      (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > -r\cdot V_c,\ V_c > 0  
+      2\ \vec{v}_{ir}           & ,\ rv > - r\cdot V_c,\ V_c < 0  ,\  \gamma=1.00 \\      
+      2\ \vec{v}_{ir}           & ,\ rv > + r\cdot V_c,\ V_c \ge 0,\  \gamma=1.01 \\
+      (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > - r\cdot V_c,\ V_c > 0  ,\  \gamma=1.01   
   \end{cases}$$
 
-$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{c}\cdot G_c),\ \gamma=1.01$$
+$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{c}\cdot G_c)$$
 
 parameter $\gamma$ introduced to prevent possible sliding that stops time evolution, since given procedure simply maintains minimal distancing speed $V_c$ in back scatter interaction. 
 
