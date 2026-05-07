@@ -105,7 +105,7 @@ $$\vec{v}_{i} += M_p(2\ m_{jc}\ \vec{v}_{jr}- M_m \vec{v}_{ir})-\vec{v}_{ir}=2\ 
 
 $$\vec{v}_{j} += M_p(2\ m_{ic}\ \vec{v}_{ir}+ M_m \vec{v}_{jr})-\vec{v}_{jr}=2\ m_{ic}\ M_p(\vec{v}_{ir}-\vec{v}_{jr})=-m_{ic}\cdot 2\ M_p\vec{v}_{ijr}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\ M_m=(m_{jc}-m_{ic})$$
+$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\ M_m=(m_{jc}-m_{ic})$$
 
 **Functions, b-e elastic**: $void\quad EmtsCollBE(void),\quad Null \quad EoutC[i]$ 
 
@@ -113,7 +113,10 @@ Reflecion of radial component, using e-e result, heavy bound $m_i \to \inf$, $v_
 
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  (\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k$$
 
-$$\vec{v}_{i} += -2\ \vec{v}_{ir}$$
+$$\begin{cases} 
+      \vec{v}_{i} += -2\ \vec{v}_{ir}        &(elastic\ rejection) \\ 
+      \vec{v}_{i} = \vec{r}/r |\vec{v}_{i} | &(central\ rejection) 
+  \end{cases}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
