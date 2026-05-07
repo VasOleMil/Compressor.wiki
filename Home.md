@@ -117,7 +117,7 @@ $$\vec{v}_{i} += -2\ \vec{v}_{ir}$$
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
-**Sizing** case for compression tasks, physical low is not developed for hard bodies, simple cases like initially static elements requires refering of mutual sufrace speed to elements center. With low event probability and minimizing speeds maintenace makes processing conditional, only cases for back scatter explicitely changes energy. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. 
+**Sizing** case for compression tasks, physicity is not developed for growing hard bodies, simple cases like initially static elements requires refer mutual sufrace speed to elements center. With low back scatter probability and minimizing speeds maintenace, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintainanceof minimal distancing speed $V_c$ in back scatter interaction: 
 
 **Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$
 
@@ -146,7 +146,7 @@ $$\vec{v}_{i} -= \begin{cases}
 
 $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{ic}\cdot G_c)$$
 
-parameter $\gamma$ introduced to prevent possible sliding that stops time evolution, since given procedure simply maintains minimal distancing speed $V_c$ in back scatter interaction. 
+_parameter $\gamma$ introduced to prevent possible sliding that stops time evolution._
 
 ### Initial speed values:
 
