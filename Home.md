@@ -133,7 +133,7 @@ $$\vec{v}_{j} -= \begin{cases}
       m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-\vec{V}_{ijc}\right) & ,\ rv - r\ V_{ijc} < 0
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=R_{c}\cdot G_c$$
+$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=R_{c}\cdot G_c$$
 
 **Functions, b-e sizing**: $void\quad EmtsCollBS(void),\quad Null \quad EoutS[i]$ 
 
@@ -144,7 +144,7 @@ $$\vec{v}_{i} -= \begin{cases}
       (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > -r\cdot V_c 
   \end{cases}$$
 
-$$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{c}\cdot G_c) \ge 0,\ \gamma=1.01$$
+$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{c}\cdot G_c) \ge 0,\ \gamma=1.01$$
 
 parameter $\gamma$ introduced to prevent possible sliding that stops time evolution, since given procedure simply maintains minimal distancing speed $V_c$ in back scatter interaction. 
 
