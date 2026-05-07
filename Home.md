@@ -124,28 +124,28 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 $$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r},\quad \vec{V}_{ijc}=\vec{V}_{jc}+\vec{V}_{ic}$$
 
 $$\vec{v}_{i} += \begin{cases} 
-      m_{jc}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
-      m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-\vec{V}_{ijc}\right) & ,\ rv - r\ V_{ijc} < 0
+      m_{jc}\cdot 2\ M_p\vec{v}_{ijr}                            & ,\ rv < - r\ V_{ijc} \\
+      m_{jc}\cdot 2\ M_p\left(\vec{v}_{ijr}-\vec{V}_{ijc}\right) & ,\ rv < + r\ V_{ijc}
   \end{cases}$$
 
 $$\vec{v}_{j} -= \begin{cases} 
-      m_{ic}\cdot 2\ M_p\vec{v}_{ijr} & ,\ rv < 0 \\
-      m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-\vec{V}_{ijc}\right) & ,\ rv - r\ V_{ijc} < 0
+      m_{ic}\cdot 2\ M_p\vec{v}_{ijr}                            & ,\ rv < - r\ V_{ijc} \\
+      m_{ic}\cdot 2\ M_p\left(\vec{v}_{ijr}-\vec{V}_{ijc}\right) & ,\ rv < + r\ V_{ijc}
   \end{cases}$$
 
-$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{ij}=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=R_{c}\cdot G_c$$
+$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=(R_{c}\cdot G_c)$$
 
 **Functions, b-e sizing**: $void\quad EmtsCollBS(void),\quad Null \quad EoutS[i]$ 
 
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
 
 $$\vec{v}_{i} -= \begin{cases} 
-      2\ \vec{v}_{ir}           & ,\ rv > - r\cdot V_c,\ V_c < 0  ,\  \gamma=1.00 \\      
-      2\ \vec{v}_{ir}           & ,\ rv > + r\cdot V_c,\ V_c \ge 0,\  \gamma=1.01 \\
-      (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > - r\cdot V_c,\ V_c > 0  ,\  \gamma=1.01   
+      2\ \vec{v}_{ir}           & ,\ rv > - r\cdot V_c,\ G_c < 0  ,\  \gamma=1.00 \\      
+      2\ \vec{v}_{ir}           & ,\ rv > + r\cdot V_c,\ G_c \ge 0,\  \gamma=1.01 \\
+      (\vec{v}_{ir}+\vec{V}_c)  & ,\ rv > - r\cdot V_c,\ G_c > 0  ,\  \gamma=1.01   
   \end{cases}$$
 
-$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{c}\cdot G_c)$$
+$$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{ic}\cdot G_c)$$
 
 parameter $\gamma$ introduced to prevent possible sliding that stops time evolution, since given procedure simply maintains minimal distancing speed $V_c$ in back scatter interaction. 
 
