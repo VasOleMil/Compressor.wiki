@@ -6,7 +6,7 @@
 
 ## Modules abstract:
 
-**Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store time change $dT$ and element position $X$ in the time storage object, apply it right before interaction processing.
+**Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store time change $dT$ and element position $X$ in the time storage object, apply it right before interaction processing. Storing two parameters ($dT$, $X$) provides operational economy on multiplying.
 
 **Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks.  
  
