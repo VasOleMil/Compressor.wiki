@@ -6,7 +6,7 @@
 
 ## Modules abstract:
 
-**Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store $dT$ and element position $X$ in the time storage object, apply it right before interaction processing.
+**Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store time change $dT$ and element position $X$ in the time storage object, apply it right before interaction processing.
 
 **Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks.  
  
@@ -135,9 +135,9 @@ $$\begin{cases}
       \vec{v}_{i} += m_{jc}\cdot M_p\cdot V \\ 
       \vec{v}_{j} -= m_{ic}\cdot M_p\cdot V
   \end{cases} \quad V=\begin{cases} 
-      2\ \vec{v}_{ijr}              & ,\ rv < + r\ V_{ijc}\ ,\ G_c  <  0 \\ 
-      2\ \vec{v}_{ijr}              & ,\ rv < - r\ V_{ijc}\ ,\ G_c \ge 0 \\
-      (\vec{v}_{ijr}-\vec{V}_{ijc}) & ,\ rv < + r\ V_{ijc}\ ,\ G_c  >  0
+      2\ \vec{v}_{ijr}              & ,\ rv < + r\ V_{ijc}\quad ,\ G_c  <  0 \\ 
+      2\ \vec{v}_{ijr}              & ,\ rv < - r\ V_{ijc}\quad ,\ G_c \ge 0 \\
+      (\vec{v}_{ijr}-\vec{V}_{ijc}) & ,\ rv < + r\ V_{ijc}\quad ,\ G_c  >  0
   \end{cases}$$
 
 $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\quad M_p=1/(m_{jc}+m_{ic}),\quad V_c=(R_{c}\cdot G_c)$$
@@ -147,9 +147,9 @@ $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{j}-\vec{r}_{i}|=R_{jt}+R_{it},\
 $$\vec{v}_{ir}=\tfrac{(\vec{v}_{i} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad  rv=(\vec{v}_i \cdot \vec{r})=\sum_{k=1}^{Rn}v_{ik}*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r}$$
 
 $$\vec{v}_{i} -= \begin{cases} 
-      2\ \vec{v}_{ir}           &\ ,\ rv > - r\cdot V_c,\ G_c < 0  \ ,\  \gamma=1.00 \\      
-      2\ \vec{v}_{ir}           &\ ,\ rv > + r\cdot V_c,\ G_c \ge 0\ ,\  \gamma=1.01 \\
-      (\vec{v}_{ir}+\vec{V}_c)  &\ ,\ rv > - r\cdot V_c,\ G_c > 0  \ ,\  \gamma=1.01   
+      2\ \vec{v}_{ir}           &\ ,\ rv > - r\cdot V_c,\quad G_c < 0  \ ,\  \gamma=1.00 \\      
+      2\ \vec{v}_{ir}           &\ ,\ rv > + r\cdot V_c,\quad G_c \ge 0\ ,\  \gamma=1.01 \\
+      (\vec{v}_{ir}+\vec{V}_c)  &\ ,\ rv > - r\cdot V_c,\quad G_c > 0  \ ,\  \gamma=1.01   
   \end{cases}$$
 
 $$r\cdot r=(\vec{r} \cdot \vec{r}),\ r=|\vec{r}_{i}|=R_{b}-R_{it},\quad V_c=\gamma\ (R_{ic}\cdot G_c)$$
