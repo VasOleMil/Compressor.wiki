@@ -3,8 +3,14 @@
 **Smart optimization** using linked lists for times storage, reduces calculation complexity from square to near linear on number of elements, with complete physicity. Number of stored non zero times defined by cylinder of radius $2\ r_{element}$, and maximal move length about $2R_{bound}$. For rare volume densities $K=0.01$ together with $N$ times related to bound interaction for thousand elements is about $N$, non linear part is about linear by value. While in close packed state there is a way reduce number to $N$ using mean free length. Therefore, summary quantity of times in smart optimization to get next step is about $N$, calculation of new times after pair interaction is also about linear $N$ complexity, result processing maintain all elastic scattering physics. Linked list is necessary for sparse manipulation, because of random minimal time position, removing from sequence do not change placing of other stored times. 
 
 **Simple optimization** is time step prediction for $N(N-1)/2$ pairs of elements. Triple or higher particle interaction is not supported correctly, procedure will process cluster consequently by pairs. Due to calculation simplicity, it is good alternative method to verify smart results, for example by using variation of sizing near inspected filling coefficient $K$. Both procedures fail on phisicity of close cluster processing, due to possible diffenerent sequence of pair processing they may as a result show further different stepping.
- 
 
+## Modules abstract:
+
+Position verifier, - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error over time. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mainly distanced from zero drift near position. Implementation for **smart** is easy since it is just storing $dT$ in element object, and using value right before interaction processing.
+
+Looped impulse rings, or zero dT watchdog, three particle interaction catcher; adjusted to $Bn (Bn + 1)/2$ sum of pairs events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold required since zero time in trusted range $dT=0$ is reachable not in local cluster but anywhere within bound. Times storage initiated by this parameter is only for debug purpose.  
+
+ 
 ## Math help section:
 
 ### Common notation:
