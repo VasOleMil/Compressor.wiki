@@ -132,9 +132,9 @@ $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 $$\vec{v}_{ijr}=\tfrac{(\vec{v}_{ij} \cdot \vec{r})}{(\vec{r} \cdot \vec{r})} \vec{r},\quad rv=(\vec{v}_{ij} \cdot \vec{r})=\sum_{k=1}^{Rn}(v_{jk}-v_{ik})*r_k, \quad \vec{V}_c =\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec{r})} \vec{r},\quad \vec{V}_{ijc}=\vec{V}_{jc}+\vec{V}_{ic}$$
 
 $$\begin{cases} 
-      \vec{v}_{i} += m_{jc}\cdot M_p\cdot V \\ 
-      \vec{v}_{j} -= m_{ic}\cdot M_p\cdot V
-  \end{cases} \quad V=\begin{cases} 
+      \vec{v}_{i} += m_{jc}\cdot M_p\cdot \vec{V} \\ 
+      \vec{v}_{j} -= m_{ic}\cdot M_p\cdot \vec{V}
+  \end{cases} \quad \vec{V}=\begin{cases} 
       2\ \vec{v}_{ijr}              & ,\ rv < + r\ V_{ijc}\quad ,\ G_c  <  0 \\ 
       2\ \vec{v}_{ijr}              & ,\ rv < - r\ V_{ijc}\quad ,\ G_c \ge 0 \\
       (\vec{v}_{ijr}-\vec{V}_{ijc}) & ,\ rv < + r\ V_{ijc}\quad ,\ G_c  >  0
