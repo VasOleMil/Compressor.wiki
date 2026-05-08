@@ -218,8 +218,9 @@ RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
     X[[j]] = s (Xj + Xi)]; Return[Rb*X]];
 
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
+```
 
-##Acknowledgements
+## Acknowledgements
 
 Special thanks to Microsoft Copilot group for editorial review and assistance in refining the readability of technical notes and module descriptions.
 
