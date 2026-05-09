@@ -39,7 +39,7 @@ For linear growing in time $R(t)=R_c (1+\alpha\ t),\quad R_c = const$, with spee
 
 _floating‑point sensitivity exceedings also forces a switch to mixture states. However, this introduces long‑term noise into the analyzers. For example, uncoordinated wayout from clustering may fail to follow the expected mean free time. Such deviations are risky because they undermine the optimized time‑storage capacity, which relies on the mean free time as an input filter._ 
 
-Trusted Interval:
+**Trusted Interval**:
 
 Simulation operates with machine precise numbers, so equalities are represented by trusted intervals that provide decision about further processing procedures. Consider sliding interval for bound-element or element-element interaction presence: $(rv\pm r\cdot V_c) = 0$ 
 
@@ -53,7 +53,7 @@ $r_k*v_k = \hat{r}_k*\hat{v}_k + \hat{r}_k*\delta + \hat{v}_k*\delta + \delta*\d
 
 For vectors $\vec{r}$ and $\vec{v}$ sum of projections magnitudes are limited by their max n-cube diagonal: $\sum_{k}^{Rn}v_k \le v\sqrt{Rn}=\sqrt{Rn\cdot vv}$. Thus scalar products in condition provide upper estimation:
 
-$+\Delta_s=...$, sliding correction: $(rv /pm r\cdot V_c) \in [-\Delta_s : +\Delta_s]$ 
+$+\Delta_s=...$, sliding correction: $(rv\pm r\cdot V_c) \in [-\Delta_s : +\Delta_s]$ 
  
 ## Math help section:
 
