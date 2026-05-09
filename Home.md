@@ -8,7 +8,17 @@
 
 **Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store time change $dT$ and element position $X$ in the time storage object, apply it right before interaction processing. Storing two parameters ($dT$, $X$) provides operational economy on multiplying.
 
-**Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks.  
+**Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks. 
+
+## Parameters ranges and accuracy:
+
+**Sizing speed and timing interplay** :
+
+Three minor sensitive bits to avoid zero time change whatchdog, $dT$ has [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798) 
+
+$$\aplpa\cdt dT>8\delta,\quad 10^{-16}$$
+
+For linear over time sizing, $dT$ about $10^{-10}$ in size calculation $R(t)=R_c (1+\alpha\ t)$, and $R(t+dT)=R(t)\left(1+ G(\alpha, t)*dT\right)$, \quad G(\alpha)=\alpha /(1+\alpha\ t)$. with $\alpha$  $1.0*10^{-4}, order estimation shows that sizing is near float accuracy $\alpha\ dT=10^{-4}*10^{-10}=10^{-14}$, cluster stall before density reached. With elastic scatterers program usually stops, watchdog counter $dT=0$ rizes. With sizing scatterers should be used direct $dT$ monitoring to stop or use mixtering with zero sizing change. Flaot over sense also intrinsically switches to mixturing, but in such a case long term analizers will process big portion of noisy data, for example not coordinated way out of clustering may not follow mean free time, which can be used to optimize time storage capacity. 
  
 ## Math help section:
 
