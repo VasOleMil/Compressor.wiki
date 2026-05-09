@@ -12,7 +12,7 @@
 
 **Statistical probes**
 
-Rely on recursive averaging for efficiency. Compared to array summation, this introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
+Rely on recursive averaging for efficiency; array‑based averaging remains an option for developers requiring statistical rigor. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
 
 $\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$
 
