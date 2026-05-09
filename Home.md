@@ -10,6 +10,10 @@
 
 **Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks. 
 
+**Statistical probes**
+
+Recursive mean update formula: $\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$
+
 ## Parameters ranges:
 
 **Sizing speed and timing relation** :
