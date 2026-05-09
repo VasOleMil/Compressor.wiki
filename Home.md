@@ -12,13 +12,16 @@
 
 **Statistical probes**
 
-* Recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
+Recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
 
 $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$$
 
-Alternative averaging methods may be applied depending on required statistical rigor.
+Alternative averaging methods may be applied depending on required statistical rigor. 
 
-* Event correlation, the difference $\<dT\>-\tau$ indicates degree of system relaxation. Together with volume density may sometimes reveal peculiarities of compression sharper then volume density $K$. The $dT$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798). Model parameters conistency can be monitered by the mean free time $\tau$ approximated from the kinetic relation $\lambda\approx v_{rms}\cdot \tau$, root mean square speed calculated as Maxwell-Boltzman $v_{rms}=\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$, the value of mean free path $\lambda$ is calculated by averaging, for example in time prediction routines. 
+* $\tau-\lambda$ correlation, or [event correlation](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин) - indicates degree of system relaxation. Together with volume density may sometimes reveal peculiarities of compression sharper then volume density $K$. 
+The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), this similarity points that events are dependent, since $PDF[\tau] multiplying with Maxwell-Boltzmann speed $PDF[v]$ is not same exponential $PDF[\lambda]$.
+
+* Parameters consistency, can be monitored by bias of average from estimation $\<dT\>-\tau$. The mean free time $\tau$ approximated from the kinetic relation $\lambda\approx v_{rms}\cdot \tau$, root mean square speed calculated as $v_{rms}=\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$, the value of mean free path $\lambda$ is calculated by averaging, for example in time prediction routines. Useful in homogeneity analysis, has similar behaviour to  time store capacity, point inline indicator.  
 
 ## Parameters ranges:
 
