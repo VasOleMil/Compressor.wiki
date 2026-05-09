@@ -14,15 +14,17 @@
 
 **Sizing speed and timing relation** :
 
-In sizing processes, the time increment $dT$ is high sensitive to floating‑point accuracy, and must be constrained to avoid triggering the zero‑time watchdog. The $dT$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), and the stability condition can be expressed as:
+In sizing processes, the time increment $dT$ is high sensitive to floating‑point accuracy, and must be constrained to avoid triggering the zero‑time watchdog. Stability condition can be expressed as:
 
 $$\alpha\cdot dT > 8\ \delta,\quad \delta=10^{-16}$$
 
 For linear growing in time $R(t)=R_c (1+\alpha\ t),\quad R_c = const$, with speed value $\alpha=1.0*10^{-4}$ and increment  $dT\approx 10^{-10}$, Order‑of‑magnitude estimation shows that the effective sizing step is near float accuracy or typically machine precision $\alpha\cdot dT=10^{-4}*10^{-10}=10^{-14}$, which leads to cluster stalling before density is reached. 
 
+The $dT$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), The mean free time $\tau$ can be approximated from the kinetic relation $\lambda=v_{rms}\cdot \tau$, root mean square speed can be calculated as $v_rms=$\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$$, the value of mean free path $\lambda$ is calculated by averaging, for example in time prediction routines. 
+
 * elastic scatterers: the program usually halts, and the watchdog counter $dT=0$ rises sharply.
 
-* sizing scatterers: direct $dT=0$ monitoring is required. Either the run must be stopped, or a mixture with zero sizing change introduced.
+* sizing scatterers: direct zero‑time monitoring is required. Either the run must be stopped, or a mixture with zero sizing change introduced.
 
 _floating‑point sensitivity exceedings also forces a switch to mixture states. However, this introduces long‑term noise into the analyzers. For example, uncoordinated wayout from clustering may fail to follow the expected mean free time. Such deviations are risky because they undermine the optimized time‑storage capacity, which relies on the mean free time as an input filter._ 
  
