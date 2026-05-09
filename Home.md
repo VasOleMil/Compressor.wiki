@@ -12,11 +12,13 @@
 
 **Statistical probes**
 
-Rely on recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
+* Recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
 
 $\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$
 
 Alternative averaging methods may be applied depending on required statistical rigor.
+
+* Event correlation, the difference $\<dT\>-\tau$ indicates degree of system relaxation. Together with volume density may sometimes reveal peculiarities of compression sharper then volume density $K$. The $dT$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798). Model parameters conistency can be monitered by the mean free time $\tau$ approximated from the kinetic relation $\lambda\approx v_{rms}\cdot \tau$, root mean square speed calculated as Maxwell-Boltzman $v_{rms}=\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$, the value of mean free path $\lambda$ is calculated by averaging, for example in time prediction routines. 
 
 ## Parameters ranges:
 
@@ -27,8 +29,6 @@ In sizing processes, the time increment $dT$ is high sensitive to floating‑poi
 $$\alpha\cdot dT > 8\ \delta,\quad \delta=10^{-16}$$
 
 For linear growing in time $R(t)=R_c (1+\alpha\ t),\quad R_c = const$, with speed value $\alpha=1.0*10^{-4}$ and increment  $dT\approx 10^{-10}$, Order‑of‑magnitude estimation shows that the effective sizing step is near float accuracy or typically machine precision $\alpha\cdot dT=10^{-4}*10^{-10}=10^{-14}$, which leads to cluster stalling before density is reached. 
-
-The $dT$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798). Model parameters conistency can be monitered by  the mean free time $\tau$ approximated from the kinetic relation $\lambda\approx v_{rms}\cdot \tau$, root mean square speed can be calculated as $v_{rms}=\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$, the value of mean free path $\lambda$ is calculated by averaging, for example in time prediction routines. The difference $<dT>-\tau$ is sensitive to correlation between steps and indicates degree of system relaxation.  
 
 * elastic scatterers: the program usually halts, and the watchdog counter $dT=0$ rises sharply.
 
