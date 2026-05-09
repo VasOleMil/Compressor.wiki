@@ -238,7 +238,7 @@ RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 
 ## Acknowledgements
 
-Special thanks to Microsoft Copilot group for editorial review and assistance in refining the readability of technical notes and module descriptions.
+Special thanks to [Microsoft Copilot](https://copilot.microsoft.com) group for editorial review and assistance in refining the readability of technical notes and module descriptions.
 
 
 
