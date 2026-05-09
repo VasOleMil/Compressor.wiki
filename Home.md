@@ -10,18 +10,16 @@
 
 **Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks. 
 
-**Statistical probes**
+**Structural indicator**: \tau-\lambda$ correlation,  or [event correlation](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин) - indicates degree of system relaxation. Together with volume density may sometimes reveal peculiarities of compression sharper then volume density $K$. 
+The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), this similarity points that events are dependent, since $PDF[\tau]$ multiplying with Maxwell-Boltzmann speed $PDF[v]$ is not same exponential $PDF[\lambda]$.
+
+**Homogenity indicator**: parameters consistency, is  monitored by bias of average from estimation $\<\lambda\>\<dT\>-v_{rms}$. The mean free time $v_{rms}$ approximated from the kinetic relation $\lambda\approx v_{rms}\cdot \tau$, root mean square speed expression $v_{rms}=\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$, the values of mean free path $\lambda$ and time $\tau$ are calculated by averaging, for example in time prediction routines.
 
 Recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
 
 $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$$
 
-Alternative averaging methods may be applied depending on required statistical rigor. 
-
-* $\tau-\lambda$ correlation, or [event correlation](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин) - indicates degree of system relaxation. Together with volume density may sometimes reveal peculiarities of compression sharper then volume density $K$. 
-The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), this similarity points that events are dependent, since $PDF[\tau]$ multiplying with Maxwell-Boltzmann speed $PDF[v]$ is not same exponential $PDF[\lambda]$.
-
-* Parameters consistency, can be monitored by bias of average from estimation $\<dT\>-\tau$. The mean free time $\tau$ approximated from the kinetic relation $\lambda\approx v_{rms}\cdot \tau$, root mean square speed calculated as $v_{rms}=\sqrt{Rn/(2\beta)},\quad \beta=m/(2\cdot kT)$, the value of mean free path $\lambda$ is calculated by averaging, for example in time prediction routines. Useful in homogeneity analysis, has similar behaviour to  time store capacity, point inline indicator.  
+Alternative averaging methods may be applied depending on required statistical rigor.  
 
 ## Parameters ranges:
 
