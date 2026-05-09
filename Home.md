@@ -49,7 +49,7 @@ $v_k = \hat{v}_k (1 + \delta)$ - radial vector component, $\hat{v}_k$ - assumed 
 
 $r\cdot V_c= \hat{r}\cdot \hat{V_c} (1 + \delta)^2$
 
-$r_k*v_k = \hat{r}_k*\hat{v}_k + \hat{r}_k*\delta + \hat{v}_k*\delta + \delta*\delta, \quad k\in [1:Rn]$ 
+$r_k*v_k = \hat{r}_k\cdot \hat{v}_k + \hat{r}_k\cdot \delta + \hat{v}_k\cdot \delta + \delta\cdot \delta, \quad k\in [1:Rn]$ 
 
 For vectors $\vec{r}$ and $\vec{v}$ sum of projections magnitudes are limited by their max n-cube diagonal: $\sum_{k}^{Rn}v_k \le v\sqrt{Rn}=\sqrt{Rn\cdot vv}$. Thus scalar products in condition provide upper estimation:
 
