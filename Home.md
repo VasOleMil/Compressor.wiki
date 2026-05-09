@@ -43,9 +43,9 @@ _floating‑point sensitivity exceedings also forces a switch to mixture states.
 
 Simulation operates with machine precise numbers, so equalities are represented by trusted intervals that provide decision about further processing procedures. Consider sliding interval for bound-element or element-element interaction presence: $(rv\pm r\cdot V_c) = 0$ 
 
-Compenents: $r_k = \hat{r}_k (1 + \delta),\quad v_k = \hat{v}_k (1 + \delta),\quad r\cdot V_c= \hat{r}\cdot \hat{V_c} (1 + \delta)^2$, hat value assumed accurate.
+compenents: $r_k = \hat{r}_k (1 + \delta),\quad v_k = \hat{v}_k (1 + \delta),\quad r\cdot V_c= \hat{r}\cdot \hat{V_c} (1 + \delta)^2$, hat value assumed accurate.
 
-Scalar products: $r_k*v_k = \hat{r}_k\cdot \hat{v}_k + \hat{r}_k\cdot \delta + \hat{v}_k\cdot \delta + \delta\cdot \delta, \quad k\in [1:Rn]$ 
+scalar products: $r_k*v_k = \hat{r}_k\cdot \hat{v}_k + \hat{r}_k\cdot \delta + \hat{v}_k\cdot \delta + \delta\cdot \delta, \quad k\in [1:Rn]$ 
 
 For vectors $\vec{r}$ and $\vec{v}$ sum of projections magnitudes are limited by their max n-cube diagonal: $\sum_{k}^{Rn}v_k \le v\sqrt{Rn}=\sqrt{Rn\cdot vv}$. Thus scalar products in condition provide upper estimation:
 
