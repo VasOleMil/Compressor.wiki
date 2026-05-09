@@ -16,9 +16,9 @@
 
 Three minor sensitive bits to avoid zero time change whatchdog, $dT$ has [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798) 
 
-$$\aplpa\cdt dT>8\delta,\quad 10^{-16}$$
+$$\alpha\cdot dT > 8\ \delta,\quad \delta=10^{-16}$$
 
-For linear over time sizing, $dT$ about $10^{-10}$ in size calculation $R(t)=R_c (1+\alpha\ t)$, and $R(t+dT)=R(t)\left(1+ G(\alpha, t)*dT\right)$, \quad G(\alpha)=\alpha /(1+\alpha\ t)$. with $\alpha$  $1.0*10^{-4}, order estimation shows that sizing is near float accuracy $\alpha\ dT=10^{-4}*10^{-10}=10^{-14}$, cluster stall before density reached. With elastic scatterers program usually stops, watchdog counter $dT=0$ rizes. With sizing scatterers should be used direct $dT$ monitoring to stop or use mixtering with zero sizing change. Flaot over sense also intrinsically switches to mixturing, but in such a case long term analizers will process big portion of noisy data, for example not coordinated way out of clustering may not follow mean free time, which can be used to optimize time storage capacity. 
+For linear over time sizing, $dT$ about $10^{-10}$ in size calculation $R(t)=R_c (1+\alpha\ t),\quad R_c = const$,  with $\alpha=1.0*10^{-4}$, order estimation shows that sizing is near float accuracy $\alpha\ dT=10^{-4}*10^{-10}=10^{-14}$, cluster stall before density reached. With elastic scatterers program usually stops, watchdog counter $dT=0$ rizes. With sizing scatterers should be used direct $dT$ monitoring, either to stop or use mixtering with zero sizing change. Float over sense also intrinsically switches to mixturing, but in such a case long term analizers will process big portion of noisy data, for example not coordinated way out of clustering may not follow mean free time, which can be used to optimize time storage capacity. 
  
 ## Math help section:
 
