@@ -14,11 +14,17 @@
 
 **Sizing speed and timing relation** :
 
-Three minor sensitive bits to avoid zero time change whatchdog, $dT$ has [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798) 
+In sizing processes, the time increment $dT$ is high sensitive to floating‑point accuracy, and must be constrained to avoid triggering the zero‑time watchdog. The $dT$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), and the stability condition can be expressed as:
 
 $$\alpha\cdot dT > 8\ \delta,\quad \delta=10^{-16}$$
 
-For linear over time sizing, $dT$ about $10^{-10}$ in size calculation $R(t)=R_c (1+\alpha\ t),\quad R_c = const$,  with $\alpha=1.0*10^{-4}$, order estimation shows that sizing is near float accuracy $\alpha\ dT=10^{-4}*10^{-10}=10^{-14}$, cluster stall before density reached. With elastic scatterers program usually stops, watchdog counter $dT=0$ rizes. With sizing scatterers should be used direct $dT$ monitoring, either to stop or use mixtering with zero sizing change. Float over sense also intrinsically switches to mixturing, but in such a case long term analizers will process big portion of noisy data, for example not coordinated way out of clustering may not follow mean free time, which can be used to optimize time storage capacity. 
+For linear growing in time $R(t)=R_c (1+\alpha\ t),\quad R_c = const$, with speed value $\alpha=1.0*10^{-4}$ and increment  $dT\approx 10^{-10}$, Order‑of‑magnitude estimation shows that the effective sizing step is near float accuracy or typically machine precision $\alpha\cdot dT=10^{-4}*10^{-10}=10^{-14}$, which leads to cluster stalling before density is reached. 
+
+* elastic scatterers: the program usually halts, and the watchdog counter $dT=0$ rises sharply.
+
+* sizing scatterers: direct $dT=0$ monitoring is required. Either the run must be stopped, or a mixture with zero sizing change introduced.
+
+_floating‑point sensitivity exceedings also forces a switch to mixture states. However, this introduces long‑term noise into the analyzers. For example, uncoordinated wayout from clustering may fail to follow the expected mean free time. Such deviations are risky because they undermine the optimized time‑storage capacity, which relies on the mean free time as an input filter._ 
  
 ## Math help section:
 
