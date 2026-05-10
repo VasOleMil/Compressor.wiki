@@ -49,8 +49,8 @@ scalar products: $r_k*v_k = \hat{r}_k\cdot \hat{v}_k + \hat{r}_k\cdot \delta + \
 
 For vectors $\vec{r}$ and $\vec{v}$ sum of projections magnitudes are limited by their max n-cube diagonal: $\sum_{k}^{Rn}v_k \le v\sqrt{Rn}=\sqrt{Rn\cdot vv}$. Thus scalar products in condition provide upper estimation:
 
-$+\Delta_s=\delta \left(r (Rn^{3/2}+(2+\delta) V_c)+Rn(\delta +\sqrt{Rn}\ v)\right)\approx \delta\ Rn^{3/2}(r+v)$, sliding correction: $(rv\pm r\cdot V_c) \in [-\Delta_s : +\Delta_s]$ 
- 
+$+\Delta_s=\delta \left(r (Rn^{1/2}+(2+\delta) V_c)+\delta +Rn^{1/2}\ v)\right)\approx \delta\ Rn^{1/2}(r+v)$, sliding correction: $(rv\pm r\cdot V_c) \in [-\Delta_s : +\Delta_s]$ 
+
 ## Math help section:
 
 ### Common notation:
