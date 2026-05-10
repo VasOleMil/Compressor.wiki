@@ -62,8 +62,8 @@ $+\Delta_s=\delta \left(r (Rn^{3/2}+(2+\delta) V_c)+Rn(\delta +\sqrt{Rn}\ v)\rig
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
 * $K$ - filling coefficent or volume density, $\rho(element)=1, K=\rho(V_b)$, units: $[relative]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
-* $\lambda$ — mean free path  
-* $\tau$ — span or relaxation time
+* $\lambda$ - mean free path  
+* $\tau$ - span or relaxation time
 
 **Elements sizing**:
 
