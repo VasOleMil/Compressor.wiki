@@ -263,11 +263,13 @@ RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 
 ### Correlation probes:
 
-* Pierson also general coefficient, direct way: 
+Variance can be assessed in two complementary ways:
+
+* Pearson correlation, also general coefficient (direct way): 
 
 $$r_{xy} =\frac{N\sum x_iy_i-\sum x_i\sum y_i}{\sqrt{N\sum x_i^2-(\sum x_i)^2}~\sqrt{N\sum y_i^2-(\sum y_i)^2}}$$
 
-* Binary averaging, complient with recursive, probabilities over noise level $P_{noise} = 50$ %:
+* Binary averaging (compliant with recursive methods): 
 
 | $xy$ | statement | expression | $P_{xy}-P_{noise}$, % | $r_{xy}$ |
 | :--- | :---: | :---: | :---: | :---: |
@@ -275,7 +277,7 @@ $$r_{xy} =\frac{N\sum x_iy_i-\sum x_i\sum y_i}{\sqrt{N\sum x_i^2-(\sum x_i)^2}~\
 | $\tau v$ | span faster | $(\delta t_i < \delta t_j \land v_i > v_j) \lor (\delta t_i > \delta t_j \land v_i < v_j)$ | 6 | 0.19 |
 | $\tau \lambda$ | span longer | $(\delta t_i > \delta t_j \land \lambda_i > \lambda_j) \lor (\delta t_i < \delta t_j \land \lambda_i < \lambda_j)$ | 38 | 0.84 |
 
-Simulation parameters: $R_n = 3,\; R_e = 1,\; \rho_e = 1,\; kT = 1,\; B_n = 100,\; K = 0.01$, data can be either [consequent or simultaneous](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
+Probabilities over noise level $P_{noise} = 50$ %. Simulation parameters: $R_n = 3,\; R_e = 1,\; \rho_e = 1,\; kT = 1,\; B_n = 100,\; K = 0.01$, data can be either [consequent or simultaneous](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
 
 
 ## Acknowledgements
