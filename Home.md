@@ -13,6 +13,8 @@
 **Structural indicator**: $\tau \lambda$ correlation,  or [event correlation](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин) - indicates degree of system relaxation. Analogous to volume density $K$ indicator, but may sometimes reveal peculiarities of compression sharper. 
 The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), this similarity points that events are dependent, since $PDF[\tau]$ multiplying with Maxwell-Boltzmann speed $PDF[v]$ is not same exponential $PDF[\lambda]$.
 
+**Homogenity indicator**: himogenety is often measured with enthropy, so without explicit connection to one, it is hard or even complex to process data.
+
 ***
 
 Recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
