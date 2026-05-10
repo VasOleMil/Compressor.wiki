@@ -41,7 +41,9 @@ _floating‑point sensitivity exceedings also forces a switch to mixture states.
 
 **Trusted Interval**:
 
-Simulation operates with machine precise numbers, so equalities are represented by trusted intervals that provide decision about further processing procedures. Consider sliding interval for bound-element or element-element interaction presence: $(rv\pm r\cdot V_c) = 0$ 
+Simulation operates with machine precise numbers, so equalities are represented by trusted intervals that provide decision about further processing procedures.
+
+Sliding interval for bound-element or element-element interaction presence: $(rv\pm r\cdot V_c) = 0$ 
 
 compenents: $r_k = \hat{r}_k (1 + \delta),\quad v_k = \hat{v}_k (1 + \delta),\quad r\cdot V_c= \hat{r}\cdot \hat{V_c} (1 + \delta)^2$, hat value assumed accurate.
 
