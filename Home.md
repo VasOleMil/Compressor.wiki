@@ -275,7 +275,7 @@ Probabilities over noise level $P_{noise}=50%$:
 | $\tau\ v$| span faster | $(\delta t_i < \delta t_j \ \land \ v_i> v_j) \lor (\delta t_i > \delta t_j \ \land \ v_i < v_j)$ | 6| 0.19 |
 | $\tau\ \lambda$ | span longer | $(\delta t_i > \delta t_j \ \land \ \lambda_i > \lambda_j) \lor ((\delta t_i < \delta t_j \ \land \ \lambda_i < \lambda_j ))$ | 38 | 0.84 |
 
-Simultation parametrs: $\{ Rn=3,\ R_e =1,\ \rho_e =1,\ kT =1,\ Bn=100, K =1\% \}$, data can be either [consiquent or simultaions](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
+Simultation parametrs: $\{ R_n = 3,\; R_e = 1,\; \rho_e = 1,\; kT = 1,\; B_n = 100,\; K = 1\% \}$, data can be either [consiquent or simultaions](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
 
 
 
