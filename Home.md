@@ -261,6 +261,17 @@ RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 ```
 
+### Correlation probes:
+
+To assess the variance, direct way,  Pierson also general coefficient:
+
+$$r_{xy} =\frac{N\sum x_iy_i-\sum x_i\sum y_i}{\sqrt{N\sum x_i^2-(\sum x_i)^2}~\sqrt{N\sum y_i^2-(\sum y_i)^2}}$$
+
+data can be either [consiquent or simultaions](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
+
+
+
+
 ## Acknowledgements
 
 Special thanks to [Microsoft Copilot](https://copilot.microsoft.com) group for editorial review and assistance in refining the readability of technical notes and module descriptions.
