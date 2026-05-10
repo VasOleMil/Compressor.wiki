@@ -267,15 +267,15 @@ To assess the variance, direct way - Pierson also general coefficient, or binary
 
 $$r_{xy} =\frac{N\sum x_iy_i-\sum x_i\sum y_i}{\sqrt{N\sum x_i^2-(\sum x_i)^2}~\sqrt{N\sum y_i^2-(\sum y_i)^2}}$$
 
-Probabilities over noise level $P_{noise}=50%$:
+Probabilities over noise level $P_{noise} = 50\%$:
 
-| $xy$ | statemnt | exression | $P_{xy}-P_{noise},\ [ \% ]$ | $r_{xy}$ |
+| $xy$ | statemnt | exression | $P_{xy}-P_{noise},\ \% $ | $r_{xy}$ |
 | :--- | :---: | :---: | :---: | :---: |
 | $\lambda\ v$ | longer faster | $(\lambda_i > \lambda_j \ \land \ v_i > v_j) \lor (\lambda_i < \lambda_j \ \land \ v_i < v_j)$ | 6 | 0.19 | 
 | $\tau\ v$| span faster | $(\delta t_i < \delta t_j \ \land \ v_i> v_j) \lor (\delta t_i > \delta t_j \ \land \ v_i < v_j)$ | 6| 0.19 |
 | $\tau\ \lambda$ | span longer | $(\delta t_i > \delta t_j \ \land \ \lambda_i > \lambda_j) \lor ((\delta t_i < \delta t_j \ \land \ \lambda_i < \lambda_j ))$ | 38 | 0.84 |
 
-Simultation parametrs: $R_n = 3\; R_e = 1\; \rho_e = 1\; kT = 1\; Bn = 100\; K = 1\% $, data can be either [consiquent or simultaions](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
+Simultation parametrs: $R_n = 3\;\ R_e = 1\;\ \rho_e = 1\;\ kT = 1\;\ Bn = 100\;\ K = 1\% $, data can be either [consiquent or simultaions](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин).
 
 
 
