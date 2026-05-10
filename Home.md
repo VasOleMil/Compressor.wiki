@@ -263,11 +263,11 @@ RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 
 ### Correlation probes:
 
-To assess the variance, direct way - Pierson also general coefficient, or binary averaging complient with recursive:
+* Pierson also general coefficient, direct way: 
 
 $$r_{xy} =\frac{N\sum x_iy_i-\sum x_i\sum y_i}{\sqrt{N\sum x_i^2-(\sum x_i)^2}~\sqrt{N\sum y_i^2-(\sum y_i)^2}}$$
 
-Probabilities over noise level $P_{noise} = 50$ %:
+* Binary averaging, complient with recursive, probabilities over noise level $P_{noise} = 50$ %:
 
 | $xy$ | statement | expression | $P_{xy}-P_{noise}$, % | $r_{xy}$ |
 | :--- | :---: | :---: | :---: | :---: |
