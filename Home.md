@@ -17,7 +17,7 @@ The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wiki
 
 ***
 
-Recursive averaging for efficiency. Compared to array summation, recursive introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
+Recursive averaging for efficiency, EMA (Exponential Moving Average) — a low‑pass filter concept in electronics. Compared to array summation, recursive averaging introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes:
 
 $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$$
 
