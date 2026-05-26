@@ -23,7 +23,7 @@ $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$$
 
 Alternative averaging methods may be applied depending on required statistical rigor.  
 
-**Compressor property**: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system.
+**Displacement invariant** and compressor property: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system.
 
 ## Parameters ranges:
 
