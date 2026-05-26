@@ -93,7 +93,7 @@ GetVolume(void)
     {
         Ei = Et->v; Xi = Ei->X;     //no out print
         for (k = 0; k < Rn; k++)    //mark out state
-            if (Xi[k] >= Rb)        { printf("\n<0"); return; }
+            if (fabs(Xi[k]) >= Rb)  { printf("\n<0"); return; }
     } while ((Et = Et->n) != Ex);
 
     printf("\nkT = "); printf(fs, kT);
