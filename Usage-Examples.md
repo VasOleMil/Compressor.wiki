@@ -4,7 +4,7 @@ Packing with elastic procedures allows to estimate accessibility of state, for h
 
 |D|-2|-1|KN|+1|+2|
 |---|---|---|---|---|---|
-|4D:25|23|24|25|26|27| 
+|4D|23|24|25|26|27| 
 |P|*|*|*|0|0| 
 
 Testing procedures:
