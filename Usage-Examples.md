@@ -29,6 +29,10 @@ extern void CompTestStep(void);
 //"CompTest.c" example
 #include"CompTest.h"
 #include"СComp.h"
+#include <time.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <windows.h>
 void
 CompTestStep()
 {
@@ -77,7 +81,7 @@ CompTestStep()
 	return;
 }
 //--------------------------------------------------------------------
-//Add to CMode.h  & CComp.h
+//Add to CMode.h & CComp.h
 extern void GetVolume(void);//output coordinates to console
 //--------------------------------------------------------------------
 //Add to CMode.c 
