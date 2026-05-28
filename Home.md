@@ -267,6 +267,26 @@ RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 ```
 
+**Rotation Normaliser**
+
+Rotation suppression in $Rn$-dimensional space. Since in $L_2$ hyperspace rotation for orthogonal presentation can be composed as $Rn \cdot (Rn - 1) / 2$ independent planar rotations, the term "axis" is a residual concept from rigid body mechanics and the rejection method in proofs. The latter definitely points to a simpler planar rotation concept, which cannot be generalised to a vector since the resulting rotation properties are governed by a different parametrical volume. 
+
+For the unit flat rotation of a coordinate pair $(i, j)$, it is possible to minimize the summary angular momentum relative to the system's center of mass $Xc$. Let $r_i$ and $r_j$ be the radius vector projections for an $e$-element relative to the center of mass:
+
+$$r_i = X_e[i] - Xc[i]$$
+
+$$r_j = X_e[j] - Xc[j]$$
+
+The angular momentum (numerator) is given by $L = \sum_{e=1}^{B_n} M_e \cdot (r_i \cdot V_e[j] - r_j \cdot V_e[i])$, while the moment of inertia (denominator) is $M = \sum_{e=1}^{B_n} M_e \cdot (r_i^2 + r_j^2)$, resulting in an effective angular speed in the plane $\omega_{ij} = L/M$.
+
+Compensation (rotation suppression) of a point with angular speed $\omega_{ij}$ has linear components $V_{rot, i} = -\omega_{ij} \cdot r_j$ and $V_{rot, j} = +\omega_{ij} \cdot r_i$ that are subtracted from the velocity of the element: 
+
+$$V_e[i] \leftarrow V_e[i] - (-\omega_{ij} \cdot r_j) = V_e[i] + \omega_{ij} \cdot r_j$$
+
+$$V_e[j] \leftarrow V_e[j] - (+\omega_{ij} \cdot r_i) = V_e[j] - \omega_{ij} \cdot r_i$$
+
+Since the planes share mutual axes, a single pass may not remove the rotation completely; complete suppression with this approach can be reached via iteration. 
+
 ### Correlation probes:
 
 Variance can be assessed in two complementary ways:
@@ -288,6 +308,8 @@ Values above $P_{noise} = 50$ % indicate correlations stronger than random varia
 ## Acknowledgements
 
 Special thanks to [Microsoft Copilot](https://copilot.microsoft.com) group for editorial review and assistance in refining the readability of technical notes and module descriptions.
+
+Gemini (Google AI) — for assistance with high-dimensional $L_2$ space physics, stabilization algorithms, and analytical solutions for decoupling linear momentum and angular velocity.
 
 
 
