@@ -256,13 +256,13 @@ RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
    For[r = 1, r <= Rn, r++,
     X[[r]] = If[r != i, RandomReal[{-1.0, 1.0}], RandomChoice[{-1, 1}]];
     S += X[[r]]^2];
-   X *= 1.0/Sqrt[S];          (*project point on random face to sphere*)
+   X *= Rb/Sqrt[S];          (*project point on random face to sphere*)
    For[r = 1, r <= Rn, r++,  (*use Pi/4 random pair coordinates rotation*)
     i = RandomInteger[{1, Rn}]; j = i; While[i == j, j = RandomInteger[{1, Rn}]];
     Xi = X[[i]];
     Xj = X[[j]];
     X[[i]] = s (Xj - Xi);
-    X[[j]] = s (Xj + Xi)]; Return[Rb*X]];
+    X[[j]] = s (Xj + Xi)]; Return[X]];
 
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 ```
