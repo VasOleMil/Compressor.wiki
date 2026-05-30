@@ -52,7 +52,7 @@ CompTestStep()
 	{		
 		sr = 1; while (sr <= Sser)
 		{
-			srand(GetTickCount());
+			srand(sr + GetTickCount());
 
 			SortAdd(1, sn, 1.0, 0.0);
 
