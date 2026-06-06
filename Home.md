@@ -144,11 +144,11 @@ $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
 $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 
-Linear approximation for BS or BE functions:
+Linear approximation for BS or BE functions at near zero $A$:
 
 $dt=-\tfrac{c}{2b},\quad |A|<\delta A$
 
-$\sqrt{1-A}-1 \approx -A/2-A^2/8 \Rightarrow \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
+$\sqrt{1-A}-1 \approx -\tfrac{A}{2}-\tfrac{A^2}{8} \Rightarrow \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
 
 ### Scattering functions:
 
