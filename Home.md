@@ -113,7 +113,8 @@ $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\righ
 
 $dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A})=\frac{b}{a}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
-**Functions**: $void\quad TimeCalcEE(void),\quad Real\quad ElintT[i,j]$
+
+**Functions**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
 
 _kinematic equation for sizing element_:
 
@@ -129,7 +130,7 @@ $VV=aa\ RS,\quad RV=ae\ RS,\quad RR=ee\ RS$
 
 $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci})^2$
 
-**Functions**: $void\quad TimeCalcBE(void),\quad Real\quad EloutT[i]$
+**Functions**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
 
 _kinematic equation for sizing element_:
 
@@ -142,6 +143,12 @@ $dt =\frac{-b+\sqrt{b^2-a\ c}}{a}$
 $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
 $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
+
+Linear approximation for BS or BE functions:
+
+$dt=-\tfrac{c}{2b},\quad |A|<\delta A$
+
+$\sqrt{1-A}-1 \approx -A/2-A^2/8 \Rightarrow \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
 
 ### Scattering functions:
 
