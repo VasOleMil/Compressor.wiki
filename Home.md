@@ -147,7 +147,7 @@ $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
 $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 
-linear approximation for BS or BE functions at near zero $A$:
+linear approximation for $BS$ or $BE$ functions at near zero $A$:
 
 $dt=-\tfrac{c}{2b},\quad |A|<\delta A,\quad b>0$
 
