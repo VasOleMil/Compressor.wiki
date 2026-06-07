@@ -111,7 +111,7 @@ _solution can be expressed in explicit two parametric normalized Viète form in 
 
 $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, 
 
-$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm\sqrt{1-A})=\frac{b}{a}(-1\pm\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
+$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm sign(b)\sqrt{1-A})=\frac{b}{a}(-1\pm sign(b)\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
 
 **Functions**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
