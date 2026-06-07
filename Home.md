@@ -242,6 +242,10 @@ _conduction_:
 
 Interact probability with one preliminarily placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is described as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probability is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percent of volume density $K$. For higher initial volume densities expression contains unoccupied volume decreasing correction.
 
+For calculation stability on high $Bn$ values may be used $X$ cubic approximation:
+
+$\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)=\exp[-((2\log \left(\tfrac{1}{Y}\right)/(Bn (Bn-1)))\approx 2\ \log \left(\tfrac{1}{Y}\right)\tfrac{Bn+1}{Bn^3}$
+
 **Placing within spherical bound**:
 
 * Simultaneous placing of all elements has same complexity as consequent in offered equal interact/move condition. For higher than percent volume densities, consequent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, and decreases with dimension value growth. 
