@@ -117,7 +117,7 @@ $1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A
 
 The three ranges associated with near-zero values of $a$, $b$, and $c$ create a complex branching matrix of six distinct boundary conditions that deal with numerical uncertainty. Implementing a prediction function that explicitly processes all six cases—or even four, when transforming to a two-parametric presentation — remains highly challenging because numerical zeros inevitably reappear as edge cases. Complete branching requires an extensive amount of algorithmic alignment. Within this project, the time-prediction function is built upon consistency invariants, which dynamically derive additional constraints from the convergence properties and self-consistency of the underlying physical process.
 
-**Functions**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
+**Functions e-e**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
 
 _kinematic equation for sizing element_:
 
@@ -137,7 +137,7 @@ linear approximation for $ES$ or $EE$ functions at near zero $A$:
 
 $dt=-\tfrac{c}{2b},\quad |A|<\delta A,\quad b>0$
 
-**Functions**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
+**Functions b-e**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
 
 _kinematic equation for sizing element_:
 
