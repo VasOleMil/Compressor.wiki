@@ -111,8 +111,9 @@ _solution can be expressed in explicit two parametric normalized Viète form in 
 
 $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, 
 
-$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm sign(b)\sqrt{1-A})=\frac{b}{a}(-1\pm sign(b)\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
+$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm \mathrm{sgn}(b)\sqrt{1-A})=\frac{b}{a}(-1\pm \mathrm{sgn}(b)\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
 
+$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8} \Rightarrow \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
 
 **Functions**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
 
@@ -147,8 +148,6 @@ $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 Linear approximation for BS or BE functions at near zero $A$:
 
 $dt=-\tfrac{c}{2b},\quad |A|<\delta A,\quad b>0$
-
-$\sqrt{1-A}-1 \approx -\tfrac{A}{2}-\tfrac{A^2}{8} \Rightarrow \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
 
 ### Scattering functions:
 
