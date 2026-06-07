@@ -115,6 +115,8 @@ $dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm \mathrm{sgn}(b)\sqrt{1-A})=\
 
 $1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8} \Rightarrow \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
 
+The three ranges associated with near-zero values of $a$, $b$, and $c$ create a complex branching matrix of six distinct boundary conditions that deal with numerical uncertainty. Implementing a prediction function that explicitly processes all six cases—or even four, when transforming to a two-parametric presentation—remains highly challenging because numerical zeros inevitably reappear as edge cases. This requires an extensive amount of algorithmic alignment. Within this project, the time-prediction function is entirely built upon consistency invariants, which dynamically derive additional constraints from the convergence properties and self-consistency of the underlying physical process.
+
 **Functions**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
 
 _kinematic equation for sizing element_:
