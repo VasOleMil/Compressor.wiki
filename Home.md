@@ -1,19 +1,19 @@
 # Welcome to the Compressor wiki!
 
-**Smart optimization**, spatial events independancy, with using linked lists for times storage, reduces calculation complexity from square to near linear on number of elements, with complete physicity. Number of stored non zero times defined by cylinder of radius $2\ r_{element}$, and maximal move length about $2R_{bound}$. For rare volume densities $K=0.01$, together with $N$ times related to bound interaction, for thousand elements is about $N$, non linear part is about linear by value. While in close packed state, there is a way reduce number to $N$ using strong correlated mean free length or time. Therefore, to get next step, summary quantity of times in smart optimization is about $N$. Calculation of new times after pair interaction is also about linear $N$ complexity, result processing - maintain all elastic scattering physics. Linked list is necessary for sparse manipulation: because of random minimal time position, removing from sequence do not change placing of other stored times. 
+**Smart optimisation**, spatial events independency, with using linked lists for times storage, reduces calculation complexity from square to near linear on number of elements, with complete physicity. Number of stored non zero times defined by cylinder of radius $2\ r_{element}$, and maximal move length about $2R_{bound}$. For rare volume densities $K=0.01$, together with $N$ times related to bound interaction, for thousand elements is about $N$, non linear part is about linear by value. While in close packed state, there is a way reduce number to $N$ using strong correlated mean free length or time. Therefore, to get next step, summary quantity of times in smart optimisation is about $N$. Calculation of new times after pair interaction is also about linear $N$ complexity, result processing - maintain all elastic scattering physics. Linked list is necessary for sparse manipulation: because of random minimal time position, removing from sequence do not change placing of other stored times. 
 
-**Simple optimization**, [eventual](https://introcs.cs.princeton.edu/java/assignments/collisions.html), is time step prediction for $N(N-1)/2$ pairs of elements. Triple or higher particle interaction is not supported correctly, procedure will process cluster consequently by pairs. Due to calculation simplicity, it is good alternative method to verify smart results, for example by using variation of sizing near inspected filling coefficient $K$. Both procedures fail on phisicity of close cluster processing, due to possible diffenerent sequence of pair processing, they may as a result show different further stepping.
+**Simple optimisation**, [eventual](https://introcs.cs.princeton.edu/java/assignments/collisions.html), is time step prediction for $N(N-1)/2$ pairs of elements. Triple or higher particle interaction is not supported correctly, procedure will process cluster consequently by pairs. Due to calculation simplicity, it is good alternative method to verify smart results, for example by using variation of sizing near inspected filling coefficient $K$. Both procedures fail on phisicity of close cluster processing, due to possible different sequence of pair processing, they may as a result show different further stepping.
 
 ## Modules abstract:
 
 **Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store time change $dT$ and element position $X$ in the time storage object, apply it right before interaction processing. Storing two parameters ($dT$, $X$) provides operational economy on multiplying.
 
-**Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threeshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks. 
+**Looped impulse rings** / **zero dT watchdog** / **three‑body interaction catcher** - adjusted to $Bn (Bn + 1)/2$, the sum of pair events with bound interaction. Any looped impulse change will be revealed in this way. Threshold is required, since zero time in trusted range $dT=0,\ |dT|<\Delta$  can occur not only in local clusters but anywhere within the bound. Times storage capacity initiated by this parameter usage is intended for debugging and extreme stability checks. 
 
 **Structural indicator**: $\tau \lambda$ correlation,  or [event correlation](https://uk.wikipedia.org/w/index.php?curid=4910798#Незалежність_величин) - indicates degree of system relaxation. Analogous to volume density $K$ indicator, but may sometimes reveal peculiarities of compression sharper. 
 The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wikipedia.org/w/index.php?curid=4910798), this similarity points that events are dependent, since $PDF[\tau]$ multiplying with Maxwell-Boltzmann speed $PDF[v]$ is not same exponential $PDF[\lambda]$.
 
-**Homogenity indicator**: himogenety is often measured with enthropy, so without explicit connection to one, it is hard or even complex to process data.
+**Homogenity indicator**: himogenety is often measured with entropy, so without explicit connection to one, it is hard or even complex to process data.
 
 ***
 
@@ -23,7 +23,7 @@ $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N$$
 
 Alternative averaging methods may be applied depending on required statistical rigor.  
 
-**Displacement invariant** and compressor property for static elements size: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system. Dynamic sizing effect on mean free path, but since a surface speed in most cases is negligible, with a good accuracy property can be propageted.
+**Displacement invariant** and compressor property for static elements size: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system. Dynamic sizing effect on mean free path, but since a surface speed in most cases is negligible, with a good accuracy property can be propagated.
 
 ## Parameters ranges:
 
@@ -39,7 +39,7 @@ For linear growing in time $R(t)=R_c (1+\alpha\ t),\quad R_c = const$, with spee
 
 * sizing scatterers: direct zero‑time monitoring is required. Either the run must be stopped, or a mixture with zero sizing change introduced.
 
-_floating‑point sensitivity exceedings also forces a switch to mixture states. However, this introduces long‑term noise into the analyzers. For example, uncoordinated wayout from clustering may fail to follow the expected mean free time. Such deviations are risky because they undermine the optimized time‑storage capacity, which relies on the mean free time as an input filter._ 
+_floating‑point sensitivity exceeding also forces a switch to mixture states. However, this introduces long‑term noise into the analysers. For example, uncoordinated wayout from clustering may fail to follow the expected mean free time. Such deviations are risky because they undermine the optimised time‑storage capacity, which relies on the mean free time as an input filter._ 
 
 **Trusted Interval**:
 
@@ -47,7 +47,7 @@ Simulation operates with machine precise numbers, so equalities are represented 
 
 Sliding interval for bound-element or element-element interaction presence: $(rv\pm r\cdot V_c) = 0$ 
 
-compenents: $r_k = \hat{r}_k (1 + \delta),\quad v_k = \hat{v}_k (1 + \delta),\quad r\cdot V_c= \hat{r}\cdot \hat{V_c} (1 + \delta)^2$, hat value assumed accurate.
+components: $r_k = \hat{r}_k (1 + \delta),\quad v_k = \hat{v}_k (1 + \delta),\quad r\cdot V_c= \hat{r}\cdot \hat{V_c} (1 + \delta)^2$, hat value assumed accurate.
 
 scalar products: $r_k*v_k = \hat{r}_k\cdot \hat{v}_k + \hat{r}_k\cdot \delta + \hat{v}_k\cdot \delta + \delta\cdot \delta, \quad k\in [1:Rn]$ 
 
@@ -64,7 +64,7 @@ $+\Delta_s=\delta \left(r (Rn^{1/2}+(2+\delta) V_c)+\delta +Rn^{1/2}\ v)\right)\
 * $R_b$ - spherical bound radius, units: $[meters]$
 * $kT$ - doubled element energy per dimension, units: $[joule]$
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
-* $K$ - filling coefficent or volume density, $\rho(element)=1, K=\rho(V_b)$, units: $[relative]$
+* $K$ - filling coefficient or volume density, $\rho(element)=1, K=\rho(V_b)$, units: $[relative]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 * $\lambda$ - mean free path  
 * $\tau$ - span or relaxation time
@@ -105,9 +105,9 @@ $$\vec{V_c}=R_c\cdot G_c\tfrac{\vec{r}}{r}=\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec
 
 ### Time change prediction: 
 
-Algebraic solution for inner and outer interaction is described in two roots of square equation. Choosing proper root for solution can be prooved by continious time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidence with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
+Algebraic solution for inner and outer interaction is described in two roots of square equation. Choosing proper root for solution can be proved by continuous time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidence with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero centre speed, disappearing.
 
-Solution can be expressed in explicit two parametric normalized Viète form in relative units:
+Solution can be expressed in explicit two parametric normalised Viète form in relative units:
 
 $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, 
 
@@ -184,7 +184,7 @@ $$\begin{cases}
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
-**Sizing** case for compression tasks, physicity is not developed for growing hard bodies, simple cases like initially static elements requires refer mutual sufrace speed to elements center. With low back scatter probability and minimizing speeds maintenace, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintainance of minimal distancing speed $V_c$ in back scatter interaction: 
+**Sizing** case for compression tasks, physicity is not developed for growing rigid bodies, simple cases like initially static elements requires refer mutual surface speed to elements centre. With low back scatter probability and minimising speeds maintenance, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintenance of minimal distancing speed $V_c$ in back scatter interaction: 
 
 **Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$
 
@@ -240,11 +240,11 @@ $$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn
 
 _conduction_:
 
-Interact probability with one preliminarily placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is described as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probability is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percents of volume density $K$. For higher initial volume densities expression contains unoccupied volume decreasing correction.
+Interact probability with one preliminarily placed element inside bound is $X_{1,2}=((2r)/(R_b-r))^{Rn}$, so move is described as $Y_{1,2}=(1-X_{1,2})$. With about square $Bn(Bn-1)/2$ possible pair contacts, move probability is equal to result product. Simplification $X_{1,2} = X_{i,j} = X, \ (i,j \ne i) \in [1:Bn]$ conceals dependency on occupied volume with increasing of number of elements, but result shows good accuracy up to Y=20%, it is about percent of volume density $K$. For higher initial volume densities expression contains unoccupied volume decreasing correction.
 
 **Placing within spherical bound**:
 
-* Simultanious placing of all elements has same complexity as consiquent in offered equal interact/move condition. For higher than percents volume densities, consiquent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, and decreases with dimension value growth. 
+* Simultaneous placing of all elements has same complexity as consequent in offered equal interact/move condition. For higher than percent volume densities, consequent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, and decreases with dimension value growth. 
 
 * Even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
 
