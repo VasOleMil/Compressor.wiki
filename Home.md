@@ -135,7 +135,7 @@ $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci}
 
 linear approximation for $ES$ or $EE$ functions at near zero $A$:
 
-$dt=-\tfrac{c}{2b},\quad |A|<\delta A,\quad b>0$
+$dt=-\tfrac{c}{2b},\quad |A|<\delta A,\quad b<0$
 
 **Functions, b-e sizing**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
 
