@@ -154,12 +154,14 @@ $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
 $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 
-linear approximation for $BS$ or $BE$ functions at near zero $A$, same e-e expressions but with opposite casing:
+linear approximation for $BS$ or $BE$ functions at near zero $A$:
 
 $$|A|<\delta A,\quad dt = \begin{cases} 
       (-c)/(2b)               & b>0 \\ 
       (b/a)(0.5\cdot A -2.0)  & b<0
   \end{cases}$$
+
+_same **e-e** expressions but with opposite casing._
 
 ### Scattering functions:
 
