@@ -136,8 +136,8 @@ $aa={G_c}^2,\quad ae=G_c(1+G_c\ t),\quad ee=(1+G_c\ t)^2,\quad RS=(R_{cj}+R_{ci}
 linear approximation for $ES$ or $EE$ functions at near zero $A$:
 
 $$|A|<\delta A,\quad dt = \begin{cases} 
-      \tfrac{-c}{2b}                 & b<0 \\ 
-      \tfrac{b}{a}(0.5\cdot A -2.0)  & b>0
+      (-c)/(2b)               & b<0 \\ 
+      (b/a)(0.5\cdot A -2.0)  & b>0
   \end{cases}$$
 
 **Functions, b-e sizing**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
@@ -154,11 +154,11 @@ $( a = (vv - VV) ),\quad( b = (rv + RV) ),\quad( c =( rr - RR) )\le 0$
 
 $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 
-linear approximation for $BS$ or $BE$ functions at near zero $A$:
+linear approximation for $BS$ or $BE$ functions at near zero $A$, same e-e expressions but with opposite casing:
 
 $$|A|<\delta A,\quad dt = \begin{cases} 
-      \tfrac{-c}{2b}                & b>0 \\ 
-      \tfrac{b}{a}(0.5\cdot A -2.0) & b<0
+      (-c)/(2b)               & b>0 \\ 
+      (b/a)(0.5\cdot A -2.0)  & b<0
   \end{cases}$$
 
 ### Scattering functions:
