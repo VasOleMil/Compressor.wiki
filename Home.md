@@ -299,7 +299,7 @@ RandomSphere(void)
             vk = Vs[k] = (rd * rand() - 1.0);      // not scaled
             rr += rk*rk; // init scalar products 
             rv += rk*vk; vv += vk*vk;
-	}  
+        }  
     }   while (vv <= 0.0); // enable bouncing, |v| > 0.0  
     // bounce point by sphere surface, repeat n steps
     for (i = 0; i < n; i++) // (a != 0.0)
