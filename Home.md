@@ -137,7 +137,7 @@ linear approximation for $ES$ or $EE$ functions at near zero $A$:
 
 $$|A|<\delta A,\quad dt = \begin{cases} 
       -\tfrac{c}{2b}   & b<0 \\ 
-       \varnothing     & b>0
+      \{\varnothing\}  & b>0
   \end{cases}$$
 
 **Functions, b-e sizing**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
@@ -157,8 +157,8 @@ $VV=V_c\ V_c,\quad RV=RD\ V_c,\quad RR=RD\ RD,\quad RD=R_b-R_t$
 linear approximation for $BS$ or $BE$ functions at near zero $A$:
 
 $$|A|<\delta A,\quad dt = \begin{cases} 
-      -\tfrac{c}{2b}                 & b>0 \\ 
-      +\tfrac{b}{a}(0.5\cdot A -2.0) & b<0
+      \tfrac{-c}{2b}                 & b>0 \\ 
+      \tfrac{b}{a}(0.5\cdot A -2.0) & b<0
   \end{cases}$$
 
 ### Scattering functions:
