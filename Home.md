@@ -280,7 +280,7 @@ RandomSphereIC[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
     X[[i]] = s (Xj - Xi);
     X[[j]] = s (Xj + Xi)]; Return[X]];
 
-RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
+RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphereIC[Rn + 2, Rb][[1 ;; Rn]];
 ```
 
 More accurate dedicated method to generate coordinates with direction, second may be used for the speeds:
