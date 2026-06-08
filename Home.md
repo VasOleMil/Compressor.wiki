@@ -283,6 +283,53 @@ RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 ```
 
+More accurate dedicated method to generate coordinates with direction, second may be used for the speeds:
+
+```c
+//--------------------------------------------------------------------
+static void // optimised globals, arrays double Xs[rn], double Vs[rn]
+RandomSphere(void)
+{
+    n = rn + rand() % rn; // rn = Rn + 2; ra = 1.0 / sqrt((double)rn);   
+    do  //  non RTS looping, tries counter rely on probability
+	{   //  coordinates & speeds, first within inscribed cube
+        for (rr = rv = vv = 0.0, k = 0; k < rn; k++)
+        {   // rd = 2.0 / RAND_MAX; 
+            rk = Xs[k] = (rd * rand() - 1.0) * ra; // inscribed
+	    vk = Vs[k] = (rd * rand() - 1.0);      // not scaled
+            rr += rk*rk; // init scalar products 
+            rv += rk*vk; vv += vk*vk;
+	}  
+    }   while (vv <= 0.0); // enable bouncing, |v| > 0.0  
+    // bounce point by sphere surface, repeat n steps
+    for (i = 0; i < n; i++) // (a != 0.0)
+    {   // get time dt to reach rn-sphere of radius 1.0  
+        // centered in origin, no point radius Rc = Rt = 0.0
+	a = vv; b = rv; c = rr - 1.0; VV = a * c; vv = b * b;
+        if  (  (c >= 0.0)   &&   (b >= 0.0)   )
+        {             dt = -0.0;              }
+        else if((vv >= VV)) // inbound should be reachable
+        {    dt = (+sqrt(vv - VV) - b) / a;   } // wiki 
+        else {        dt = -0.0;              } // warning
+        //  Move to sphere surface
+        for (k = 0; k < rn; k++) Xs[k] += Vs[k] * dt;
+        //  reject point by sphere surface, repeat n steps
+        for(rv = 0.0, k = 0; k < rn; k++)
+	{   //prepare for bounce, scalar product 
+            rk = Xs[k]; 
+	    vk = Vs[k]; rv += rk * vk;
+        }   RV = 2.0 * rv; rr = rv = vv = 0.0;
+        for(k = 0; k < rn; k++) 
+        {
+            rk = Xs[k]; Vs[k] -= RV * rk; //bounce by sphere surface
+            vk = Vs[k];  rr += rk*rk;
+            rv += rk*vk; vv += vk*vk;     //refresh scalar products
+        }
+    }      
+}//Generate random point, and speed on rn-sphere of radius 1.0
+//--------------------------------------------------------------------
+```
+
 **Rotation Normaliser**
 
 Rotation suppression in $Rn$-dimensional space. Since in $L_2$ hyperspace rotation for orthogonal presentation can be composed as $Rn \cdot (Rn - 1) / 2$ independent planar rotations, the term "axis" is a residual concept from rigid body mechanics and the rejection method in proofs. The latter definitely points to a simpler planar rotation concept, which cannot be generalised to a vector since the resulting rotation properties are governed by a different parametrical volume. 
