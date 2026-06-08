@@ -296,7 +296,7 @@ RandomSphere(void)
         for (rr = rv = vv = 0.0, k = 0; k < rn; k++)
         {   // rd = 2.0 / RAND_MAX; 
             rk = Xs[k] = (rd * rand() - 1.0) * ra; // inscribed
-	    vk = Vs[k] = (rd * rand() - 1.0);      // not scaled
+            vk = Vs[k] = (rd * rand() - 1.0);      // not scaled
             rr += rk*rk; // init scalar products 
             rv += rk*vk; vv += vk*vk;
 	}  
@@ -305,7 +305,7 @@ RandomSphere(void)
     for (i = 0; i < n; i++) // (a != 0.0)
     {   // get time dt to reach rn-sphere of radius 1.0  
         // centered in origin, no point radius Rc = Rt = 0.0
-	a = vv; b = rv; c = rr - 1.0; VV = a * c; vv = b * b;
+        a = vv; b = rv; c = rr - 1.0; VV = a * c; vv = b * b;
         if  (  (c >= 0.0)   &&   (b >= 0.0)   )
         {             dt = -0.0;              }
         else if((vv >= VV)) // inbound should be reachable
@@ -315,9 +315,9 @@ RandomSphere(void)
         for (k = 0; k < rn; k++) Xs[k] += Vs[k] * dt;
         //  reject point by sphere surface, repeat n steps
         for(rv = 0.0, k = 0; k < rn; k++)
-	{   //prepare for bounce, scalar product 
+        {   //prepare for bounce, scalar product 
             rk = Xs[k]; 
-	    vk = Vs[k]; rv += rk * vk;
+            vk = Vs[k]; rv += rk * vk;
         }   RV = 2.0 * rv; rr = rv = vv = 0.0;
         for(k = 0; k < rn; k++) 
         {
