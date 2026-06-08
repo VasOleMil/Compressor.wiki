@@ -2,7 +2,7 @@
 
 **Smart optimisation**, spatial events independency, with using linked lists for times storage, reduces calculation complexity from square to near linear on number of elements, with complete physicity. Number of stored non zero times defined by cylinder of radius $2\ r_{element}$, and maximal move length about $2R_{bound}$. For rare volume densities $K=0.01$, together with $N$ times related to bound interaction, for thousand elements is about $N$, non linear part is about linear by value. While in close packed state, there is a way reduce number to $N$ using strong correlated mean free length or time. Therefore, to get next step, summary quantity of times in smart optimisation is about $N$. Calculation of new times after pair interaction is also about linear $N$ complexity, result processing - maintain all elastic scattering physics. Linked list is necessary for sparse manipulation: because of random minimal time position, removing from sequence do not change placing of other stored times. 
 
-**Simple optimisation**, [eventual](https://introcs.cs.princeton.edu/java/assignments/collisions.html), is time step prediction for $N(N-1)/2$ pairs of elements. Triple or higher particle interaction is not supported correctly, procedure will process cluster consequently by pairs. Due to calculation simplicity, it is good alternative method to verify smart results, for example by using variation of sizing near inspected filling coefficient $K$. Both procedures fail on phisicity of close cluster processing, due to possible different sequence of pair processing, they may as a result show different further stepping.
+**Simple optimisation**, [eventual](https://introcs.cs.princeton.edu/java/assignments/collisions.html), is time step prediction for $N(N-1)/2$ pairs of elements. Triple or higher particle interaction is not supported correctly, procedure will process cluster consequently by pairs. Due to calculation simplicity, it is good alternative method to verify smart results, for example by using variation of sizing near inspected filling coefficient $K$. Both procedures fail on physicity of close cluster processing, due to possible different sequence of pair processing, they may as a result show different further stepping.
 
 ## Modules abstract:
 
@@ -242,7 +242,7 @@ Maxwell–Boltzmann PDF: $p(v,\beta,n)=2 \beta^{n/2}v^{n-1}\exp(-\beta v^2)/\Gam
 
 **Functions**: $Vc[kT,\ Tt],\ Vd[...],\ Vs[...],\ Vt[...]$
 
-**Bound size**: for testing, radius is obtained from simplified expression of equal gemetrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
+**Bound size**: for testing, radius is obtained from simplified expression of equal geometrical probability interact $X$ or move $Y$, with unit element radius $r=1(1 \pm R_d)$ and $R_d$ accuracy. 
 
 $$Y=\tfrac{1}{2}=\left(1-\left(\tfrac{2}{R_b/r-1}\right)^{Rn} \right)^{\tfrac{Bn(Bn-1)}{2}}, \quad R_b =  r \left(1+2\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)^{-1/Rn}\right), \quad V(r,Rn)=\tfrac{\pi^{Rn/2}}{\Gamma(Rn/2+1)} r^{Rn}$$
 
@@ -256,9 +256,9 @@ $\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)=1-\exp\left[-\log \left(\tfrac{1}{Y}\rig
 
 **Placing within spherical bound**:
 
-* Simultaneous placing of all elements has same complexity as consequent in offered equal interact/move condition. For higher than percent volume densities, consequent procedure is more efficient, but there no analitical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, and decreases with dimension value growth. 
+* Simultaneous placing of all elements has same complexity as consequent in offered equal interact/move condition. For higher than percent volume densities, consequent procedure is more efficient, but there no analytical treatment for biased by size positions. Both procedures are less effective in higher dimensions, for casual space $Rn=3$ reachable with consequent placing $K$ is about 30%, and decreases with dimension value growth. 
 
-* Even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generetated positions. 
+* Even distribution in cube requires $V_{cube}/V_{ball}$ increasing complexity on number of generated positions. 
 
 | $Rn \to n$ | | | | | | | | | | |
 | :--- | :---: | :---: | :---: |  :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -291,7 +291,7 @@ RandomSphereIC[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphereIC[Rn + 2, Rb][[1 ;; Rn]];
 ```
 
-Orther, more accurate, dedicated method to generate coordinates with direction, second may be used for the speeds:
+Other, more accurate, dedicated method to generate coordinates with direction, second may be used for the speeds:
 
 _Improoved "Inflated Cube" is using separate projectioning and further multiple reflections from surface. Once projected to the surface, subsequent reflections will use mostly linear approximation described in time prediction [section](#time-change-prediction)._
 
