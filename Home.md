@@ -293,7 +293,7 @@ RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphereIC[Rn + 2, Rb][[1 ;; Rn]];
 
 Orther, more accurate, dedicated method to generate coordinates with direction, second may be used for the speeds:
 
-_improoved "Inflated Cube" is using separate projectioning and further multiple reflections from surface._
+_Improoved "Inflated Cube" is using separate projectioning and further multiple reflections from surface. Once projected to the surface, subsequent reflections will use mostly linear approximation described in time prediction [section](#time-change-prediction)._
 
 ```c
 //--------------------------------------------------------------------
@@ -332,12 +332,12 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
         }// Move to sphere surface
         for (k = 0; k < rn; k++) Xs[k] += Vs[k] * dt;
         //  reject point by sphere surface, repeat n steps
-        for(rv = 0.0, k = 0; k < rn; k++)
+        for (rv = 0.0, k = 0; k < rn; k++)
         {   //prepare for bounce, scalar product 
             rk = Xs[k]; 
             vk = Vs[k]; rv += rk * vk;
         }   RV = 2.0 * rv; rr = rv = vv = 0.0;
-        for(k = 0; k < rn; k++) 
+        for (k = 0; k < rn; k++) 
         {
             rk = Xs[k]; Vs[k] -= RV * rk; //bounce by sphere surface
             vk = Vs[k];  rr += rk*rk;
