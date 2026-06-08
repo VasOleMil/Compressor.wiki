@@ -323,12 +323,12 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
         else if(fabs(RR) < dA && (b != 0.0)   )
         {   // A = VV / RV, approximation
             dt = (b > 0) ? -0.5 * c / b:
-              b / a * (0.5 * RR - 2.0); j = 0;
+               b / a * (0.5 * RR - 2.0); j = 0;
         }   // dA = 2.0 * sqrt(2.0 * 10^-Fm)
         else if (j) // take square root
         {
             dt = (RV <= VV) ? -0.0:
-              (+sqrt(RV - VV) - b) / a; 
+               (sqrt(RV - VV) - b) / a; 
         }// Move to sphere surface
         for (k = 0; k < rn; k++) Xs[k] += Vs[k] * dt;
         //  reject point by sphere surface, repeat n steps
