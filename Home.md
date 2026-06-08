@@ -257,7 +257,7 @@ $\left(1-Y^{\tfrac{2}{Bn(Bn-1)}}\right)=1-\exp\left[-\log \left(\tfrac{1}{Y}\rig
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | $\tfrac{V_{cube}}{V_{ball}}=\left(\tfrac{4}{\pi}\right)^{n/2} \Gamma\left(n/2+1\right)$ | 1.00 | 1.27 | 1.91 | 3.24 | 6.08 | 12.38 | 27.09 | 63.07 | 155.22 | 401.54 |
 
-* Dedicated approximate solution, "inflated cube" method, with a [projection property](https://uk.wikipedia.org/w/index.php?curid=4932525#Густина_розподілу_по_координаті): a uniform random distribution on the surface of a $S_n\ =\ Rn+2$, $A_n\ =\ Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn \ge 2$ dimensional ball:
+* Dedicated approximate solution, "Inflated Cube" method, with a [projection property](https://uk.wikipedia.org/w/index.php?curid=4932525#Густина_розподілу_по_координаті): a uniform random distribution on the surface of a $S_n\ =\ Rn+2$, $A_n\ =\ Rn+1$  dimensional sphere without two arbitrarily selected coordinates is equivalent to a uniform random distribution in the volume of a $Rn \ge 2$ dimensional ball:
 
 $$\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)}=\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}\ \Rightarrow\ PDF_{ball}[Rn]=PDF_{sphere}[Rn+2]$$
 
@@ -283,18 +283,18 @@ RandomSphereIC[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
 RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphereIC[Rn + 2, Rb][[1 ;; Rn]];
 ```
 
-More accurate dedicated method to generate coordinates with direction, second may be used for the speeds:
+Orther, more accurate, dedicated method to generate coordinates with direction, second may be used for the speeds:
 
-_improoved "Infladet Cube" is using separate projectioning and further multiple reflections from surface._
+_improoved "Inflated Cube" is using separate projectioning and further multiple reflections from surface._
 
 ```c
 //--------------------------------------------------------------------
-// optimised globals, arrays double Xs[rn], double Vs[rn]
+// optimised globals, arrays: double Xs[rn], double Vs[rn]
 static void // Bounce after Cube placing, slower than RandomSphereIC
 RandomSphereBC(void) // compared to IC, provide distributed direction
 {          
     n = rn + rand() % rn; // rn = Rn + 2; ra = 1.0 / sqrt((double)rn);   
-    do  //  non RTS looping, tries counter rely on probability
+    do  //  non RTOS looping, tries counter rely on probability
 	{   //  coordinates & speeds, first within inscribed cube
         for (rr = rv = vv = 0.0, k = 0; k < rn; k++)
         {   // rd = 2.0 / RAND_MAX; 
