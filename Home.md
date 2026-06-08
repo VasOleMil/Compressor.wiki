@@ -267,7 +267,7 @@ $$PDF_{sphere}\left(Rn,\tfrac{x}{Rb}\right)=\tfrac{\Gamma[Rn/2]}{\sqrt{\pi}\ \Ga
 ```wolfram
 (*=====Wolfram Language=====*)
 
-RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
+RandomSphereIC[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
    X = Array[0.0 &, Rn]; s = N[1/Sqrt[2]]; S = 0.0; i = RandomInteger[{1, Rn}];
    For[r = 1, r <= Rn, r++,
     X[[r]] = If[r != i, RandomReal[{-1.0, 1.0}], RandomChoice[{-1, 1}]];
@@ -285,11 +285,14 @@ RandomBall[Rn_: 2, Rb_: 1.0] := RandomSphere[Rn + 2, Rb][[1 ;; Rn]];
 
 More accurate dedicated method to generate coordinates with direction, second may be used for the speeds:
 
+_improoved "Infladet Cube" is using separate projectioning and further multiple reflections from surface._
+
 ```c
 //--------------------------------------------------------------------
-static void // optimised globals, arrays double Xs[rn], double Vs[rn]
-RandomSphere(void)
-{
+// optimised globals, arrays double Xs[rn], double Vs[rn]
+static void // Bounce after Cube placing, slower than RandomSphereIC
+RandomSphereBC(void) // compared to IC, provide distributed direction
+{          
     n = rn + rand() % rn; // rn = Rn + 2; ra = 1.0 / sqrt((double)rn);   
     do  //  non RTS looping, tries counter rely on probability
 	{   //  coordinates & speeds, first within inscribed cube
