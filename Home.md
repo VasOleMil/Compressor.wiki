@@ -324,7 +324,7 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
         {   // A = VV / RV, approximation
             dt = (b > 0) ? -0.5 * c / b:
               b / a * (0.5 * RR - 2.0); j = 0;
-        }  // dA = 2.0 * sqrt(2.0 * 10^-Fm)
+        }   // dA = 2.0 * sqrt(2.0 * 10^-Fm)
         else if (j) // take square root
         {
             dt = (RV <= VV) ? -0.0:
