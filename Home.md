@@ -274,7 +274,7 @@ RandomSphere[Rn_: 2, Rb_: 1.0] := Module[{i, j, r, s, S, X, Xi, Xj},
     S += X[[r]]^2];
    X *= Rb/Sqrt[S];          (*project point on random face to sphere*)
    For[r = 1, r <= Rn, r++,  (*use Pi/4 random pair coordinates rotation*)
-    i = RandomInteger[{1, Rn}]; j = i; While[i == j, j = RandomInteger[{1, Rn}]];
+    i = RandomInteger[{1, Rn}]; While[j = RandomInteger[{1, Rn}]; i != j];
     Xi = X[[i]];
     Xj = X[[j]];
     X[[i]] = s (Xj - Xi);
