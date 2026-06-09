@@ -111,7 +111,7 @@ Solution can be expressed in explicit two parametric normalised Viète form in r
 
 $a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0,\quad D=b^2-a c,\quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$ 
 
-$dt = \tfrac{-b \pm\sqrt{b^2 - a c}}{a} = \left(\tfrac{b}{a} | \tfrac{B}{A}\right)\left[ -1 \pm\mathrm{sgn}(b) \sqrt{1 - A} \right] = \mathrm{sgn}(a) \sqrt{\tfrac{c}{a}} \left[ -\mathrm{sgn}(b) \sqrt{\tfrac{1}{|A|}} \pm \sqrt{\tfrac{1}{|A|} - \mathrm{sgn}(a)} \right]$
+$dt = \tfrac{-b \pm\sqrt{b^2 - a c}}{a} = \left(\tfrac{b}{a} | \tfrac{B}{A}\right)\left[ -1 \pm\mathrm{sgn}(b) \sqrt{1 - A} \right] = \mathrm{sgn}(a) \sqrt{\tfrac{c}{a}} \left[ -\mathrm{sgn}(b) \sqrt{\tfrac{1}{|A|}} \pm \sqrt{\tfrac{1}{|A|} - \mathrm{sgn}\left(\tfrac{c}{a} \right)} \right]$
 
 The tree of identities above represents a dual-parameter mapping of the quadratic Viète form into two alternative dimensionless invariants: the Center Form ($A$) and the Right Form ($1/A$). The rightmost expression introduces a temporary domain transition (complex values when $a c < 0$) on a purely algebraic level, it serves as a foundational analytical roadmap for creating custom stable solvers:
 
