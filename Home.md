@@ -107,22 +107,21 @@ $$\vec{V_c}=R_c\cdot G_c\tfrac{\vec{r}}{r}=\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec
 
 Algebraic solution for inner and outer interaction is described in two roots of square equation. Choosing proper root for solution can be proved by continuous time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidence with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero centre speed, disappearing.
 
-Solution can be expressed in explicit two parametric normalised Viète form in relative units:
+Solution can be expressed in explicit two parametric normalised Viète form in relative units, - double parametric projection for testing orthogonal stability:
 
-$a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0$, 
+$a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0,\quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$, 
 
-$dt =\frac{-b\pm\sqrt{b^2-ac}}{a}=\frac{B}{A}(-1\pm \mathrm{sgn}(b)\sqrt{1-A})=\frac{b}{a}(-1\pm \mathrm{sgn}(b)\sqrt{1-A}), \quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$
+$dt = \tfrac{-b \pm\sqrt{b^2 - a c}}{a} = \tfrac{b|B}{a|A} \left[ -1 \pm\mathrm{sgn}(b) \sqrt{1 - A} \right] = \mathrm{sgn}(a) \sqrt{\tfrac{c}{a}} \left[ -\mathrm{sgn}(b) \sqrt{\tfrac{1}{A}} \pm \sqrt{\tfrac{1}{A} - 1} \right]$
 
-$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$
-
-The three ranges associated with near-zero values of $a$, $b$, and $c$ create a complex branching matrix of six distinct boundary conditions that deal with numerical uncertainty. Implementing a prediction function that explicitly processes all six cases—or even four, when transforming to a two-parametric presentation—remains highly challenging because numerical zeros inevitably reappear as edge cases. Complete branching requires an extensive amount of algorithmic alignment. Within this project, the time-prediction function is built upon consistency invariants, which dynamically derive additional constraints from the convergence properties and self-consistency of the underlying physical process.
-
-$$\tfrac{-b + \sqrt{b^2 - a c}}{a} = \tfrac{b}{a} \left[ -1 + \mathrm{sgn}(b) \sqrt{1 - \tfrac{ac}{bb}} \right] = \mathrm{sgn}(a) \sqrt{\tfrac{c}{a}} \left[ -\mathrm{sgn}(b) \sqrt{\tfrac{bb}{ac}} + \sqrt{\tfrac{bb}{ac} - 1} \right]$$
-
-**Double parametric projection for testing orthogonal stability:** The tree of identities above represents a dual-parameter mapping of the quadratic Viète form into two alternative dimensionless invariants: the Center Form ($A = \tfrac{ac}{bb}$) and the Right Form ($\tfrac{1}{A} = \tfrac{bb}{ac}$). While the rightmost expression introduces a temporary domain transition (complex values when $ac < 0$) on a purely algebraic level, it serves as a foundational analytical roadmap for creating custom stable solvers:
+The tree of identities above represents a dual-parameter mapping of the quadratic Viète form into two alternative dimensionless invariants: the Center Form ($A = \tfrac{ac}{bb}$) and the Right Form ($\tfrac{1}{A} = \tfrac{bb}{ac}$). While the rightmost expression introduces a temporary domain transition (complex values when $ac < 0$) on a purely algebraic level, it serves as a foundational analytical roadmap for creating custom stable solvers:
 
 * The Center Form ($A \to 0$): Resolves cancellation errors when $b^2 \gg ac$ (head-on bounds/collisions) via a standard Taylor series of $\sqrt{1-A}$.
+
+$$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$$
+
 * The Right Form ($A \to 1$): Isolates the non-analytical square-root singularity near the tangent flight zone ($D \to 0, A \to 1$, grazing or sliding contacts) by switching to the smooth variable $\xi = \frac{bb}{ac} - 1 \to 0$. This enables a robust Taylor expansion of the $\sqrt{1+\xi}$ term without exception or numeric noise generation in IEEE 754 double precision.
+
+The three ranges associated with near-zero values of $a$, $b$, and $c$ create a complex branching matrix of six distinct boundary conditions that deal with numerical uncertainty. Implementing a prediction function that explicitly processes all six cases—or even four, when transforming to a two-parametric presentation—remains highly challenging because numerical zeros inevitably reappear as edge cases. Complete branching requires an extensive amount of algorithmic alignment. Within this project, the time-prediction function is built upon consistency invariants, i.e. aliasing correction with parametric projection, allowed adaptation in uncertain range; which dynamically derive additional constraints from the convergence properties and self-consistency of the underlying physical process.
 
 **Functions, e-e sizing**: $void\quad TimeCalcES(void),\quad Real\quad ElintT[i,j]$
 
