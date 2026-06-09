@@ -105,7 +105,7 @@ $$\vec{V_c}=R_c\cdot G_c\tfrac{\vec{r}}{r}=\tfrac{Vc\cdot r}{(\vec{r} \cdot \vec
 
 ### Time change prediction: 
 
-Algebraic solution for inner and outer interaction is described in two roots of square equation. Choosing proper root for solution can be proved by continuous time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidence with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero centre speed, disappearing.
+Algebraic solution for inner and outer interaction is described in two roots of square equation. Choosing proper root for solution can be proved by continuous time property $|dt`(\alpha,v)|<\inf$ with positive time change $0 \le dt$. Coincidence with non sizing condition and reversing speed direction selects one proper root. Two differences in sized elements compared to static: interacting even with zero center speed, disappearing.
 
 Solution can be expressed in explicit two parametric normalised Viète form in relative units, - double parametric projection for testing orthogonal stability:
 
@@ -198,7 +198,7 @@ $$\begin{cases}
 
 $$rr=r\cdot r=(\vec{r} \cdot \vec{r}),\ r=r_{i}=|\vec{r}_{i}|=R_{b}-R_{it}$$
 
-**Sizing** case for compression tasks, physicity is not developed for growing rigid bodies, simple cases like initially static elements requires refer mutual surface speed to elements centre. With low back scatter probability and minimising speeds maintenance, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintenance of minimal distancing speed $V_c$ in back scatter interaction: 
+**Sizing** case for compression tasks, physicity is not developed for growing rigid bodies, simple cases like initially static elements requires refer mutual surface speed to elements center. With low back scatter probability and minimising speeds maintenance, makes processing conditional. Therefore only growth case rise system energy, that is good for simulation with local heating of compact clusters. Given procedures are mainly elastic, with maintenance of minimal distancing speed $V_c$ in back scatter interaction: 
 
 **Functions, e-e sizing**: $void\quad EmtsCollES(void),\quad Null \quad ElintS[i,j]$
 
