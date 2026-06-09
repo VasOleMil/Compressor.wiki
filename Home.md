@@ -109,13 +109,13 @@ Algebraic solution for inner and outer interaction is described in two roots of 
 
 Solution can be expressed in explicit two parametric normalised Viète form in relative units, - double parametric projection for testing orthogonal stability:
 
-$a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0,\quad D=b^2-a c,\quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$, 
+$a\ dt^2+2b\ dt+c=0, \quad A\left(\frac{dt}{B}\right)^2+2\left(\frac{dt}{B}\right)+1=0,\quad D=b^2-a c,\quad B=\frac{c}{b}, \quad A=\frac{a c}{b b}=B\frac{a}{b}$ 
 
 $dt = \tfrac{-b \pm\sqrt{b^2 - a c}}{a} = \left(\tfrac{b}{a} | \tfrac{B}{A}\right)\left[ -1 \pm\mathrm{sgn}(b) \sqrt{1 - A} \right] = \mathrm{sgn}(a) \sqrt{\tfrac{c}{a}} \left[ -\mathrm{sgn}(b) \sqrt{\tfrac{1}{A}} \pm \sqrt{\tfrac{1}{A} - 1} \right]$
 
 The tree of identities above represents a dual-parameter mapping of the quadratic Viète form into two alternative dimensionless invariants: the Center Form ($A$) and the Right Form ($1/A$). The rightmost expression introduces a temporary domain transition (complex values when $a c < 0$) on a purely algebraic level, it serves as a foundational analytical roadmap for creating custom stable solvers:
 
-* The Center Form ($A \to 0$): Resolves cancellation errors when $b^2 \gg ac$ (head-on bounds/collisions) via a standard Taylor series:
+* The Center Form ($A \to 0$): Resolves cancellation errors when $b^2 \gg ac$ (head-on bounds/collisions) via a standard Taylor series, optianal linear advantage in square root calculation in the $\delta A$ range:
 
 $$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$$
 
