@@ -119,7 +119,7 @@ The tree of identities, two forms presented by multiplier selector, represents a
 
 $$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$$
 
-* The Right Form ($A \to 1$): Isolates the non-analytical square-root singularity near the tangent flight zone ($D \to 0$, grazing or sliding contacts) by switching to the variable $\xi = A - 1 \to 0$, together center form it can be concluded about non linear noise behaviour and use more than linear methods to build root iterator. 
+* The Right Form ($A \to 1$): Isolates the non-analytical square-root singularity near the tangent flight zone ($D \to 0$, grazing or sliding contacts) by switching to the variable $\xi = A - 1 \to 0$, together with center form it can be concluded about non linear noise behaviour and use more than linear methods to build root iterator. 
 
 The three ranges associated with near-zero values of $a$, $b$, and $c$ create a complex branching matrix of six distinct boundary conditions that deal with numerical uncertainty. Implementing a prediction function that explicitly processes all six cases—or even four, when transforming to a two-parametric presentation—remains highly challenging because numerical zeros inevitably reappear as edge cases. Complete branching requires an extensive amount of algorithmic alignment. Within this project, the time-prediction function is built upon consistency invariants, i.e. aliasing correction with parametric projection, allowed adaptation in uncertain range; which dynamically derive additional constraints from the convergence properties and self-consistency of the underlying physical process.
 
