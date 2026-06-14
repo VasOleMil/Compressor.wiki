@@ -23,7 +23,7 @@ $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N,\quad A_s=1/N$$
 
 $$L_s​=L_s​+A_s​⋅(L_c​−L_s​),\quad\lambda=\sqrt{L_s},\quad \Delta(T_s)=(1−A_s​)^{T_s}$$
 
-Starting steps threshold $T_s$ to stabilise value is required, $\Delta\approx 0.0018,\ T_s=400,\ A_s=1/64$. Initial value estimation for rared densities as linear distances between elements centers: $\lambda = Rb/Bn^{Rn}$. Alternative averaging methods may be applied depending on required statistical rigor.  
+Starting steps threshold $T_s$ to stabilise value is required, $\Delta\approx 0.0018,\ T_s=400,\ A_s=1/64$. Initial value estimation for rared densities as linear distances between elements centers: $\lambda = Rb/Bn^{1/Rn}$. Alternative averaging methods may be applied depending on required statistical rigor.  
 
 **Displacement invariant** and compressor property for static elements size: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system. Dynamic sizing effect on mean free path, but since a surface speed in most cases is negligible, with a good accuracy property can be propagated.
 
