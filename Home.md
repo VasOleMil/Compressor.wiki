@@ -121,7 +121,7 @@ The tree of identities, two forms presented by multiplier selector, represents a
 
 $$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$$
 
-* The Right Form ($A \to 1$): Indicates non-linear numerical noise behaviour and the strategy for restoring lost mantissa bits after initial root evaluation. Utilising the complete analytical equation for every iteration is less optimal than applying a single cubic Halley iteration as the final refinement step. This correction step can be directly used for spatial position validation by substituting $dr=v⋅dt$ back into the quadratic Vieta form. 
+* The Right Form ($A \to 1$): Indicates non-linear numerical noise behaviour and the strategy for restoring lost mantissa bits after initial root evaluation. Utilising the complete analytical equation for every iteration is less optimal than applying a single cubic Halley [iteration ](https://github.com/VasOleMil/Sqrt/blob/master/README.md ) as the final refinement step. This correction step can be directly used for spatial position validation by substituting $dr=v⋅dt$ back into the quadratic Vieta form. 
 
 The residual difference $R$ can be efficiently calculated in C using macro FP_FAST_FMA, function fma(x, y, z), or the intermediate Horner form: $R=dt\cdot(a\cdot dt+2\cdot b)+c$.
 
