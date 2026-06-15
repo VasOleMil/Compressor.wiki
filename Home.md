@@ -21,7 +21,7 @@ The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wiki
 
 $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N,\quad A_r=1/N$$
 
-$$L_s​ = L_s​ + A_r ​\cdot (L_c ​− L_s​),\quad\lambda=\sqrt{L_s},\quad \Delta(A_n)=(1−A_r​)^{A_n}$$
+$$L_s​ = L_s​ + A_r ​\cdot (L_c ​− L_s​),\quad\lambda=\sqrt{L_s},\quad \Delta(A_r,\ A_n)=(1−A_r​)^{A_n}$$
 
 Starting steps threshold $A_n$ to stabilise value is required, $\Delta\approx 0.0018,\ A_n=400,\ A_r=1/64$. Initial value estimation for rared densities as linear distances between elements centers: $\lambda = Rb/Bn^{1/Rn}$. Alternative averaging methods may be applied depending on required statistical rigor.  
 
