@@ -69,7 +69,7 @@ $+\Delta_s=\delta \left(r (Rn^{1/2}+(2+\delta) V_c)+\delta +Rn^{1/2}\ v)\right)\
 * $K$ - filling coefficient or volume density, $\rho(element)=1, K=\rho(V_b)$, units: $[relative]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
 * $\lambda=\sqrt{L_s}$ - mean free path and mean square path value
-* $\tau$ - span or relaxation time
+* $\tau$ or $T_a$ - span or relaxation time
 
 **Elements sizing**:
 
@@ -121,7 +121,9 @@ The tree of identities, two forms presented by multiplier selector, represents a
 
 $$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta A = 2\sqrt{2 \cdot \delta}\approx 4.21*10^{-8}\quad\text{IEEE 754 double}$$
 
-* The Right Form ($A \to 1$): Indicates non-linear numerical noise behavior and the strategy for restoring lost mantissa bits after initial root evaluation. Utilizing the complete analytical equation for every iteration is less optimal than applying a single cubic Halley iteration as the final refinement step. This correction step can be directly used for spatial position validation by substituting $dr=v⋅dt$ back into the quadratic Vieta form. The residual difference $R$ can be efficiently calculated using the intermediate Horner form: $R=dt\cdot(a\cdot dt+2\cdot b)+c$.
+* The Right Form ($A \to 1$): Indicates non-linear numerical noise behaviour and the strategy for restoring lost mantissa bits after initial root evaluation. Utilising the complete analytical equation for every iteration is less optimal than applying a single cubic Halley iteration as the final refinement step. This correction step can be directly used for spatial position validation by substituting $dr=v⋅dt$ back into the quadratic Vieta form. 
+
+_The residual difference $R$ can be efficiently calculated in C using macro $FP_FAST_FMA$, function $fma(x, y, z)$, or the intermediate Horner form: $R=dt\cdot(a\cdot dt+2\cdot b)+c$_.
 
 The three ranges associated with near-zero values of $a$, $b$, and $c$ create a complex branching matrix of six distinct boundary conditions that deal with numerical uncertainty. Implementing a prediction function that explicitly processes all six cases—or even four, when transforming to a two-parametric presentation—remains highly challenging because numerical zeros inevitably reappear as edge cases. Complete branching requires an extensive amount of algorithmic alignment. Within this project, the time-prediction function is built upon consistency invariants, i.e. aliasing correction with parametric projection, allowed adaptation in uncertain range; which dynamically derive additional constraints from the convergence properties and self-consistency of the underlying physical process.
 
