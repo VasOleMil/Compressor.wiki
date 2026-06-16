@@ -123,7 +123,7 @@ $$1-\sqrt{1-A} \approx \tfrac{A}{2}+\tfrac{A^2}{8}\quad \Rightarrow\quad \delta 
 
 * The Right Form ($A \to 1$): Indicates non-linear numerical noise behaviour and the strategy for restoring lost mantissa bits after initial root evaluation. Utilising the complete analytical equation for every iteration is less optimal than applying a single cubic Halley [iteration ](https://github.com/VasOleMil/Sqrt/blob/master/README.md ) as the final refinement step. This correction step can be directly used for spatial position validation by substituting $dr=v\cdot dt$ back into the quadratic Vieta form:
 
-$$x_n=x_p-\tfrac{2 (a\ x_p +b) \left(x_p (a\ x_p +2\ b)+c-R\right)}{2\ b (3 a\ x_p +2\ b)+a (3 a\ x^2_p-c+R)},\quad x\to dt,\ dr$$ 
+$$x_n=x_p-\tfrac{2 (a\ x_p +b)R}{4 (b^2-a\ c)+3\ a R}=x_p-\tfrac{2 (a\ x_p +b) R}{4\ D+3\ a R},\quad x\to dt,\ dr$$ 
 
 The residual difference $R$ can be efficiently calculated in C using macro FP_FAST_FMA, function fma(x, y, z), or the intermediate Horner form: $R=dt\cdot(a\cdot dt+2\cdot b)+c$.
 
