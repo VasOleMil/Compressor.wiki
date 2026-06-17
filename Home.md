@@ -317,8 +317,8 @@ static void // Bounce after Cube placing, slower than RandomSphereIC
 RandomSphereBC(void) // compared to IC, provide distributed direction
 {          
     n = rn + rand() % rn; // rn = Rn + 2; ra = 1.0 / sqrt((double)rn);   
-    do  //  non RTOS looping, tries counter rely on probability
-	{   //  coordinates & speeds, first within inscribed cube
+    do  // coordinates & speeds, first within inscribed cube
+    {   // non RTOS looping, tries counter rely on probability
         for (rr = rv = vv = 0.0, k = 0; k < rn; k++)
         {   // rd = 2.0 / RAND_MAX; 
             rk = Xs[k] = (rd * rand() - 1.0) * ra; // inscribed
