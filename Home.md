@@ -346,7 +346,7 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
                 VV = dt * (vv + b) + c;
                 dt-= vv*VV / (2.0*RV+1.5*a*VV);
             }   j = 0;//   done 
-	}   //  dA = 2.0 * sqrt(2.0 * 10^(-Fm))
+        }   //  dA = 2.0 * sqrt(2.0 * 10^(-Fm))
         else if (j)  if (RV >= 0.0) // root tti
         {
             dt = (sqrt(RV) - b) / a;
