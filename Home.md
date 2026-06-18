@@ -313,7 +313,7 @@ _Improoved "Inflated Cube" is using separate projectioning and further multiple 
 ```c
 //--------------------------------------------------------------------
 // optimised globals, arrays: double Xs[rn], double Vs[rn]
-static void // Bounce after Cube placing, slower than RandomSphereIC
+static  void // Bounce after Cube placing, slower than RandomSphereIC
 RandomSphereBC(void) // compared to IC, provide distributed direction
 {          
     n = rn + rand() % rn; // rn = Rn + 2; ra = 1.0 / sqrt((double)rn);   
@@ -326,9 +326,9 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
             rr += rk*rk; // init scalar products 
             rv += rk*vk; vv += vk*vk;
         }  
-    }   while (vv <= 0.0); // enable bouncing, |v| > 0.0  
-    // bounce point by sphere surface, repeat n steps
-    for (i = 0; i < n; i++) // (a != 0.0)
+    }   while (vv <= 0.0);  // enable bouncing, |v| > 0.0  
+    //  Bounce point by sphere surface, repeat n steps
+    for (i = 0; i < n; i++) // ( a=v*v != 0.0 )
     {   // get time dt to reach rn-sphere of radius 1.0  
         // centered in origin, no point radius Rc = Rt = 0.0
         a = vv; b = rv; c = rr - 1.0;  j = 1;
@@ -345,7 +345,7 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
                 vv = a * dt + b;
                 VV = dt * (vv + b) + c;
                 dt-= vv*VV / (2.0*RV+1.5*a*VV);
-            }   j = 0;//   done 
+            }   j = 0;  // done 
         }   //  dA = 2.0 * sqrt(2.0 * 10^(-Fm))
         else if (j)  if (RV >= 0.0) // root tti
         {
@@ -354,7 +354,7 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
             VV = dt * (vv + b) + c;
             dt-= vv * VV / (2.0*RV + 1.5*a*VV);
         }   else {    dt = -0.0;             };
-        // Move to sphere surface
+        //  Move to sphere surface
         for (k = 0; k < rn; k++) Xs[k] += Vs[k] * dt;
         //  reject point by sphere surface, repeat n steps
         for (rv = 0.0, k = 0; k < rn; k++)
@@ -365,8 +365,8 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
         for (k = 0; k < rn; k++) 
         {
             rk = Xs[k]; Vs[k] -= RV * rk; //bounce by sphere surface
-            vk = Vs[k];  rr += rk*rk;
-            rv += rk*vk; vv += vk*vk;     //refresh scalar products
+            vk = Vs[k]; rr += rk*rk;
+            rv+= rk*vk; vv += vk*vk;      //refresh scalar products
         }
     }      
 }//Generate random point, and speed on rn-sphere of radius 1.0
