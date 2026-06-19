@@ -17,13 +17,13 @@ The $dT$ and $\lambda$ distribution follows an [exponential PDF](https://uk.wiki
 
 ***
 
-**Recursive averaging** for efficiency, EMA (Exponential Moving Average) — a low‑pass filter concept in electronics. Compared to array summation, recursive averaging introduces inertia: the mean adjusts gradually, reducing sensitivity to noise but slightly lagging behind instantaneous changes. Alternative averaging methods may be applied depending on required statistical rigor. For computational purpose path mean square values used:
+**Recursive averaging** for efficiency leverages the Exponential Moving Average (EMA) — a conceptual low‑pass filter adapted from electronics. Compared to standard array summation, recursive averaging introduces numerical inertia: the mean adjusts gradually, reducing sensitivity to noise at the cost of a slight lag behind instantaneous changes. Alternative averaging methods may be applied depending on the required statistical rigor. For computational efficiency, path mean square values are utilized:
 
 $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N,\quad A_r=1/N$$
 
 $$L_s​ = L_s​ + A_r ​\cdot (L_c ​− L_s​),\quad\lambda=\sqrt{L_s},\quad \Delta L_s/L_s=(1−A_r​)^{A_n}$$
 
-Starting steps threshold $A_n$ to stabilise value is required, $\Delta\approx 0.0018,\ A_n=400,\ A_r=1/64$. Initial value estimation for rared densities as linear distances between elements centers: $\lambda = Rb/Bn^{1/Rn}$. Reducing the time-span list can be selective or general: the first uses direct path values (requiring $Rn$ multiplications and accumulations per step), while the latter simplifies to multiplying the average time span $T_a$ by $v_{rms}$ speed ​. Given this low complexity, running a separate, high-rigor FMA procedure for final path and time values independently after compression is computationally reasonable.
+A threshold of starting steps $A_n$ is required to stabilize the value ($\Delta\approx 0.0018,\ A_n=400,\ A_r=1/64$). For rare densities, the initial value estimation is derived from linear distances between element centers: $\lambda = Rb/Bn^{1/Rn}$. Reducing the time-span list can be selective or general: the first uses direct path values (requiring $Rn$ multiplications and accumulations per step), while the latter simplifies to multiplying the average time span $T_a$ by $v_{rms}=\sqrt{Rn\cdot kT/{m_e}}$ speed ​. Given this low complexity, running a separate, high-rigor FMA procedure for final path and time values independently after compression is computationally reasonable.
 
 **Displacement invariant** and compressor property for static elements size: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system. Dynamic sizing effect on mean free path, but since a surface speed in most cases is negligible, with a good accuracy property can be propagated.
 
