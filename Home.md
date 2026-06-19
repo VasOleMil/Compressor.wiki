@@ -6,6 +6,14 @@
 
 _both procedures fail on physicity of close clusters, triple or higher particle interaction is not supported correctly, procedures will process cluster consequently by pairs. Due to possible different sequence of pair processing, methods may as a result show different further multi-partical stepping._
 
+**Implementation Peculiarities**: Cache-Driven Event Processing
+
+The core peculiarity of this asynchronous implementation lies in utilizing sequentially traversed lists for event storage management, rather than the bisectional EDMD binary priority trees, or advanced direct Probability Density Function (PDF) predictors based on exponential mean free time.
+
+Since the target event list remains near-linear in size, and its traversal complexity is comparable to the next-event computation itself, a major performance advantage is achieved. While the list size could be further compressed using platform-specific aligned buffers and reduced pointer sizes, the current implementation relies on a highly portable, platform-independent index minimization approach.
+
+Consequently, the primary speed-up over classic implementations ([known](https://arxiv.org/pdf/1004.3501) since 1980 and earlier) is achieved through optimized CPU cache utilization rather than theoretical asymptotic complexity. By ensuring sequential memory access, the design plays directly into the strengths of modern hardware prefetchers, avoiding the pointer-chasing and cache-miss bottlenecks inherent in tree structures. Given the ubiquitous nature of modern CPU cache architectures and profiling tools, this hardware-friendly design provides high portability, making the program suitable for large-scale data generation, such as materials science reference databases.
+
 ## Modules abstract:
 
 **Position verifier** - restoring final position before interaction, for initially calculated time change $dT$, not reduced by other interactions intermediate steps which accumulate summing error. Verifier thus is more accurate, since variable ranges in $dT$ calculation are mostly away from zero drift near position. Implementation for **smart** is straightforward, store time change $dT$ and element position $X$ in the time storage object, apply it right before interaction processing. Storing two parameters ($dT$, $X$) provides operational economy on multiplying.
