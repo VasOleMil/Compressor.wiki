@@ -294,7 +294,7 @@ $$\tfrac{V_{dome}(Rn)}{V_{ball}(Rn)}=\tfrac{S_{cup}(Rn+2)}{S_{sphere}(Rn+2)}\ \R
 
 $$PDF_{sphere}\left(Rn,\tfrac{x}{Rb}\right)=\tfrac{\Gamma[Rn/2]}{\sqrt{\pi}\ \Gamma[(Rn-1)/2]} \left(1-\left(\tfrac{x}{Rb}\right)^2\right)^{(Rn-3)/2},\quad Rn_{sphere} \ge 4,\ x \in [-Rb:+Rb]$$
 
-the lower bound $Rn{sphere} \ge 4$ is determined by the algorithm's operational capabilities; the sphere-to-line projection remains valid for lower dimension $Rn=3$ and is widely known as the Archimedes' cap theorem.
+the lower bound $Rn_{sphere} \ge 4$ is determined by the algorithm's operational capabilities; the sphere-to-line projection remains valid for lower dimension $Rn=3$ and is widely known as the Archimedes' cap theorem.
 
 
 ```wolfram
