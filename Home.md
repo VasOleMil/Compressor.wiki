@@ -6,7 +6,7 @@
 
 _both procedures fail on physicity of close clusters, triple or higher particle interaction is not supported correctly, procedures will process cluster consequently by pairs. Due to possible different sequence of pair processing, methods may as a result show different further multi-partical stepping._
 
-## Implementation Peculiarities:
+## Implementation peculiarities:
 
 **Cache-Driven Event Processing**: the core peculiarity of this asynchronous implementation lies in utilising sequentially traversed lists for event storage management, rather than the bisectional EDMD binary priority trees, or advanced direct Probability Density Function (PDF) predictors based on exponential mean free time. Since the target event list remains near-linear in size, and its traversal complexity is comparable to the next-event computation itself, a major performance advantage is achieved. While the list size could be further compressed using platform-specific aligned buffers and reduced pointer sizes, the current implementation relies on a highly portable, platform-independent index minimisation approach.
 
