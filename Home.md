@@ -161,6 +161,8 @@ $$|A|<\delta A,\quad dt = \begin{cases}
       (b/a)(0.5\cdot A -2.0)  & b>0
   \end{cases}$$
 
+_**a** is ready source for relative average speed evaluation._
+
 **Functions, b-e sizing**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
 
 _kinematic equation for sizing element_:
