@@ -31,7 +31,7 @@ $$\lambda_{new} = (\lambda*(N-1)+\text{current value})/N,\quad A_r=1/N$$
 
 $$L_s​ = L_s​ + A_r ​\cdot (L_c ​− L_s​),\quad\lambda=\sqrt{L_s},\quad \Delta L_s/L_s=(1−A_r​)^{A_n}$$
 
-A threshold of starting steps $A_n$ is required to stabilize the value ($\Delta\approx 0.0018,\ A_n=400,\ A_r=1/64$). For rare densities, the initial value estimation is derived from linear distances between element centers: $\lambda = Rb/Bn^{1/Rn}$. Reducing the time-span list can be selective or general: the first uses direct path values (requiring $Rn$ multiplications and accumulations per step), while the latter simplifies to multiplying the average time span $T_a$ by average relative speed $V_a=\sqrt{V_s}$ or close $v_{rms}\approx\sqrt{Rn\cdot kT/{m_e}}$ [speed](#initial-speed-values) value​. Given this low complexity, running a separate, high-rigor FMA procedure for final path and time values independently after compression is computationally reasonable.
+A threshold of starting steps $A_n$ is required to stabilize the value ($\Delta\approx 0.0018,\ A_n=400,\ A_r=1/64$). For rare densities, the initial value estimation is derived from linear distances between element centers: $\lambda = Rb/Bn^{1/Rn}$. Reducing the time-span list can be selective or general: the first uses direct path values (requiring $Rn$ multiplications and accumulations per step), while the latter simplifies to multiplying the average time span $T_a$ by average relative speed $\sqrt{V_a}$ or close $v_{rms}\approx\sqrt{Rn\cdot kT/{m_e}}$ [speed](#initial-speed-values) value​. Given this low complexity, running a separate, high-rigor FMA procedure for final path and time values independently after compression is computationally reasonable.
 
 **Displacement invariant** and compressor property for static elements size: Mean Free Path $\lambda$ does not depend on temperature. A simple proof follows from the time  $\tau$ prediction [expression](#time-change-prediction):  multiplying $\tau$ by velocity  $\vec{v}$ gives a displacement invariant with respect to both $\tau$ and  $\vec{v}$. Thus, one can always switch to a frame where one element is at rest, and the invariance holds for the entire system. Dynamic sizing effect on mean free path, but since a surface speed in most cases is negligible, with a good accuracy property can be propagated.
 
@@ -76,7 +76,7 @@ $+\Delta_s=\delta \left(r (Rn^{1/2}+(2+\delta) V_c)+\delta +Rn^{1/2}\ v)\right)\
 * $T_e$ or $t$ - eventual time for current sizing speed, units: $[second]$
 * $K$ - filling coefficient or volume density, $\rho(element)=1, K=\rho(V_b)$, units: $[relative]$
 * $D_m$ or $\delta$ - machine precision, unit float accuracy: value about $\pm10^{-15}$
-* $V_a=\sqrt{V_s}$ - average relative mean square speed 
+* $\sqrt{V_a}$ - average relative mean square speed 
 * $\lambda=\sqrt{L_s}$ - mean free path and mean square path value
 * $\tau$ or $T_a$ - span or relaxation time
 
