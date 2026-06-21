@@ -355,7 +355,7 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
             {   // use linear approximation
                 dt = (b > 0.0) ? -0.5 * c / b:
                     b / a * (0.50 * RR - 2.0);
-            }   // do both mantissa restore 
+            }   //  dA = 2.0 * sqrt(2.0 * Dm); 
             else// full sqrt computation
             {   dt = (+sqrt(RV) - b) / a;     }
             // restore bits by Haley step 
