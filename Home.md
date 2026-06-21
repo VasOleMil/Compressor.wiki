@@ -350,12 +350,12 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
         if  (   (c  >= 0.0)   && (b >= 0.0)   )
         {             dt = -0.0;              }
         else if (RV >= 0.0) // one root tti
-        {
+        {   //  dA = 2.0 * sqrt(2.0 * Dm); 
             if  (fabs(RR) < dA && (b != 0.0)  )
             {   // use linear approximation
                 dt = (b > 0.0) ? -0.5 * c / b:
                     b / a * (0.50 * RR - 2.0);
-            }   //  dA = 2.0 * sqrt(2.0 * Dm); 
+            }   
             else// full sqrt computation
             {   dt = (+sqrt(RV) - b) / a;     }
             // restore bits by Haley step 
