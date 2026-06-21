@@ -161,7 +161,7 @@ $$|A|<\delta A,\quad dt = \begin{cases}
       (b/a)(0.5\cdot A -2.0)  & b>0
   \end{cases}$$
 
-_equation coefficient **a** is good source of approxamation for relative average squared speed._
+_equation coefficient **a** is good source of relative average squared speed estimation._
 
 **Functions, b-e sizing**: $void\quad TimeCalcBS(void),\quad Real\quad EloutT[i]$
 
