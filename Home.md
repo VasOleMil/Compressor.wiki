@@ -352,11 +352,11 @@ RandomSphereBC(void) // compared to IC, provide distributed direction
         else if (RV >= 0.0) // one root tti
         {   //  dA = 2.0 * sqrt(2.0 * Dm); 
             if  (fabs(RR) < dA && (b != 0.0)  )
-            {   // use linear approximation
+            {   // Linear Taylor approximation
                 dt = (b > 0.0) ? -0.5 * c / b:
                     b / a * (0.50 * RR - 2.0);
-            }   
-            else// full sqrt computation
+            }   // first part assumed accurate
+            else// Full sqrt computation
             {   dt = (+sqrt(RV) - b) / a;     }
             // restore bits by Haley step 
             vv = a * dt + b;  VV = dt*(vv+b)+c;
